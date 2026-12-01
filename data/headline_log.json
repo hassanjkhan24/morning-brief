@@ -1,10 +1,31 @@
 [
   {
+    "title": "China restricts exports of humanoid robots \u2014 and underlying tech",
+    "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+    "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-01T02:56:04+00:00"
+  },
+  {
+    "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+    "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
+    "summary": "Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang as the chipmaker strengthens oversight of export control.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-01T02:39:40+00:00"
+  },
+  {
     "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
     "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
     "summary": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
     "source": "CNBC",
     "pub_iso": "2026-12-01T01:12:25+00:00"
+  },
+  {
+    "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
+    "link": "https://www.cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html",
+    "summary": "The rebound in Anthropic shares changes everything for the AI trade, CNBC's Jim Cramer said Monday.",
+    "source": "CNBC",
+    "pub_iso": "2026-11-30T23:27:29+00:00"
   },
   {
     "title": "CNBC's The China Connection newsletter: World after Nvidia",
@@ -439,26 +460,5 @@
     "summary": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
     "source": "CNBC",
     "pub_iso": "2026-11-30T09:24:57+00:00"
-  },
-  {
-    "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-    "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-    "summary": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services.",
-    "source": "CNBC",
-    "pub_iso": "2026-11-30T08:01:01+00:00"
-  },
-  {
-    "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-    "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
-    "summary": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial\u2019s WLFI token tumbled more than 50%.",
-    "source": "CNBC",
-    "pub_iso": "2026-11-30T07:27:33+00:00"
-  },
-  {
-    "title": "Nvidia-backed Sakana AI CEO says foundation models are among history\u2019s fastest-depreciating assets",
-    "link": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
-    "summary": "Sakana AI CEO David Ha said foundation models depreciate rapidly and that AI advances could sharply reduce the cost of training large models.",
-    "source": "CNBC",
-    "pub_iso": "2026-11-30T07:20:26+00:00"
   }
 ]
