@@ -1,5 +1,12 @@
 [
   {
+    "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+    "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+    "summary": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-01T01:12:25+00:00"
+  },
+  {
     "title": "CNBC's The China Connection newsletter: World after Nvidia",
     "link": "https://www.cnbc.com/2026/11/30/cnbcs-the-china-connection-newsletter-world-after-nvidia.html",
     "summary": "China's artificial intelligence companies now have greater urgency to adhere to Beijing's self-sufficiency push.",
@@ -453,12 +460,5 @@
     "summary": "Sakana AI CEO David Ha said foundation models depreciate rapidly and that AI advances could sharply reduce the cost of training large models.",
     "source": "CNBC",
     "pub_iso": "2026-11-30T07:20:26+00:00"
-  },
-  {
-    "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-    "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-    "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
-    "source": "CNBC",
-    "pub_iso": "2026-11-30T06:43:14+00:00"
   }
 ]
