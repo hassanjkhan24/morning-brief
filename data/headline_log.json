@@ -1,5 +1,33 @@
 [
   {
+    "title": "Warren Buffett mourned as far more than a great investor",
+    "link": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html",
+    "summary": "The world is sharing its love and admiration for Warren Buffett, who died \"peacefully\" yesterday at the age of 96.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-03T14:58:49+00:00"
+  },
+  {
+    "title": "AI and quantum computing raise encryption risks: What you need to know",
+    "link": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+    "summary": "Cryptography, encryption, post-quantum cryptography \u2014 these are all terms you may have come across. Let's break down what's happened and what it all means.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-03T14:45:31+00:00"
+  },
+  {
+    "title": "Gold jumps 2% as bitcoin slides on latest encryption panic",
+    "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+    "summary": "Gold rallied Thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-03T14:40:08+00:00"
+  },
+  {
+    "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+    "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
+    "summary": "The RAV4 is a crucial product for the Japanese automaker and has been among the best-selling vehicles in the U.S. for a decade but sales have fallen in 2026.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-03T14:33:59+00:00"
+  },
+  {
     "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
     "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
     "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
@@ -19,6 +47,13 @@
     "summary": "A Goldman Sachs analyst believes that Micron\u2019s stock has been unfairly beaten down, but he\u2019s taking a more cautious view of Seagate shares.",
     "source": "MarketWatch",
     "pub_iso": "2026-12-03T14:07:00+00:00"
+  },
+  {
+    "title": "Our top 10 things to watch in the stock market Thursday",
+    "link": "https://www.cnbc.com/investingclub/2026/12/03/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+    "summary": "Cybersecurity concerns are crushing bitcoin and hurting the stock market.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-03T14:05:32+00:00"
   },
   {
     "title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
@@ -460,33 +495,5 @@
     "summary": "The VIX just has an historic decline. Here's what the market has done under previous collapses",
     "source": "CNBC",
     "pub_iso": "2026-12-02T21:20:04+00:00"
-  },
-  {
-    "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-    "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-    "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-02T21:12:07+00:00"
-  },
-  {
-    "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
-    "link": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html",
-    "summary": "Twitch CEO Dan Clancy said he plans to step down from the role but will remain until his successor joins.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-02T21:05:01+00:00"
-  },
-  {
-    "title": "Why Boeing is rising again \u2014 and what could drive its next leg higher",
-    "link": "https://www.cnbc.com/investingclub/2026/12/02/why-boeing-is-rising-again-and-what-could-drive-its-next-leg-higher.html",
-    "summary": "After a bruising stretch for the stock, it has started to dawn on investors \"that the orders are huge,\" Jim Cramer said.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-02T21:04:05+00:00"
-  },
-  {
-    "title": "Huang jokes about his ouster on stage from GTC DC: \u2018I missed Nvidia for like two weeks\u2019",
-    "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-    "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-02T21:04:02+00:00"
   }
 ]
