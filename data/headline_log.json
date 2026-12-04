@@ -1,5 +1,40 @@
 [
   {
+    "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+    "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+    "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
+    "source": "CNBC",
+    "pub_iso": "2026-12-04T20:17:42+00:00"
+  },
+  {
+    "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
+    "link": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
+    "summary": "Fresh questions about OpenAI\u2019s growth trajectory are hanging over Oracle\u2019s stock and credit markets.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-04T20:16:00+00:00"
+  },
+  {
+    "title": "Housing costs aren\u2019t just a Gen Z problem \u2014 their parents also pay a price when young adults buy homes",
+    "link": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
+    "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-04T20:15:00+00:00"
+  },
+  {
+    "title": "Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer",
+    "link": "https://www.cnbc.com/2026/12/04/as-tech-stocks-tank-options-bulls-find-new-hero-in-overlooked-cyber-etfs.html",
+    "summary": "Cybersecurity ETFs are a standout for options traders as the greater tech sector slides.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-04T20:13:14+00:00"
+  },
+  {
+    "title": "Are \u2018zero-sugar\u2019 foods actually healthier? What nutrition experts say",
+    "link": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
+    "summary": "Are zero-sugar foods and beverages actually sugar-free and healthier? Here's what nutrition experts say about the sweetener found in many of those products.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-04T19:53:37+00:00"
+  },
+  {
     "title": "3 stocks of small-cap healthcare innovators selected by a five-star money manager",
     "link": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
     "summary": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.",
@@ -215,6 +250,13 @@
     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
     "source": "MarketWatch",
     "pub_iso": "2026-12-04T16:00:00+00:00"
+  },
+  {
+    "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+    "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+    "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-04T15:50:03+00:00"
   },
   {
     "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
@@ -460,19 +502,5 @@
     "summary": "Anthropic\u2019s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
     "source": "MarketWatch",
     "pub_iso": "2026-12-04T02:34:00+00:00"
-  },
-  {
-    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-    "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-    "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-04T02:13:48+00:00"
-  },
-  {
-    "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
-    "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
-    "summary": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-04T01:57:58+00:00"
   }
 ]
