@@ -1,5 +1,68 @@
 [
   {
+    "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+    "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+    "summary": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-04T18:50:10+00:00"
+  },
+  {
+    "title": "Government shutdown threat could derail holiday travel",
+    "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+    "summary": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-04T18:37:32+00:00"
+  },
+  {
+    "title": "Why has the stock market\u2019s most famous predictor failed?",
+    "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
+    "summary": "The market might not be as overvalued as we thought, but it\u2019s not all good news",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-04T18:35:00+00:00"
+  },
+  {
+    "title": "We have $4 million in a traditional 401(k) after 50 years of marriage. How can we avoid an astronomical tax bill?",
+    "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+    "summary": "\u201cBetween my pension and Social Security, we have an income of about $7,600 a month.\u201d",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-04T18:30:00+00:00"
+  },
+  {
+    "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+    "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+    "summary": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here\u2019s what fund investors should watch.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-04T18:25:37+00:00"
+  },
+  {
+    "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company\u2019s Nasdaq-listed stock is plunging.",
+    "link": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
+    "summary": "Freedom Holding Corp.\u2019s stock was falling by 30% and losing more than $3 billion in market cap as SEC alleges fraud against the company and its CEO.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-04T18:19:00+00:00"
+  },
+  {
+    "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+    "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+    "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-04T18:17:29+00:00"
+  },
+  {
+    "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+    "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
+    "summary": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-04T18:16:00+00:00"
+  },
+  {
+    "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+    "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+    "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-04T18:14:43+00:00"
+  },
+  {
     "title": "The U.S. proposed a definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
     "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
     "summary": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
@@ -348,26 +411,5 @@
     "summary": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
     "source": "CNBC",
     "pub_iso": "2026-12-04T01:34:34+00:00"
-  },
-  {
-    "title": "Tesla CEO Elon Musk warns of Cybercab risks: \u2018Taxi life is a hard life\u2019",
-    "link": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
-    "summary": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-04T00:38:44+00:00"
-  },
-  {
-    "title": "Nvidia\u2019s Jensen Huang is under fire and AI volatility is rising. Here\u2019s how exposed the S&P 500 really is.",
-    "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-    "summary": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-04T00:17:00+00:00"
-  },
-  {
-    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-    "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-    "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-04T00:16:13+00:00"
   }
 ]
