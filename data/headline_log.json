@@ -1,5 +1,19 @@
 [
   {
+    "title": "The U.S. proposed a definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+    "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
+    "summary": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-04T18:09:00+00:00"
+  },
+  {
+    "title": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
+    "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+    "summary": "\u201cSince I didn\u2019t spend any real money on the flights, he said I should split the rest of the trip\u2019s costs with him 50/50.\u201d",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-04T18:00:00+00:00"
+  },
+  {
     "title": "How cryptography guards what matters most: Visualization",
     "link": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
     "summary": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.",
@@ -26,6 +40,20 @@
     "summary": "Cheniere Energy, Astera Labs and Atlassian are among the large eligible contenders.",
     "source": "MarketWatch",
     "pub_iso": "2026-12-04T17:01:00+00:00"
+  },
+  {
+    "title": "Warren Buffett said buying his home was one of his best investments\u2014but not because of how much money it made him",
+    "link": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
+    "summary": "Buffett could have made more money by investing in stocks instead of buying his home, but he doesn't regret the purchase.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-04T17:00:01+00:00"
+  },
+  {
+    "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+    "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+    "summary": "\u201cShe had unmonitored access to their entire estate but denied taking anything.\u201d",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-04T17:00:00+00:00"
   },
   {
     "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
@@ -341,12 +369,5 @@
     "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
     "source": "CNBC",
     "pub_iso": "2026-12-04T00:16:13+00:00"
-  },
-  {
-    "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-    "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-    "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic\u2019s research has added urgency to post-quantum migration",
-    "source": "CNBC",
-    "pub_iso": "2026-12-03T23:47:56+00:00"
   }
 ]
