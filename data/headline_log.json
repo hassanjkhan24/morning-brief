@@ -1,5 +1,19 @@
 [
   {
+    "title": "How cryptography guards what matters most: Visualization",
+    "link": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
+    "summary": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-04T17:38:35+00:00"
+  },
+  {
+    "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
+    "link": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
+    "summary": "Vanguard is developing target-date investments with private assets alongside Blackstone, raising questions about fees, performance and liquidity.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-04T17:36:40+00:00"
+  },
+  {
     "title": "This hedge-fund manager says these two stocks could be the real AI play",
     "link": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
     "summary": "AI will decimate jobs. But these two stocks could capitalize on a field that will grow thanks to the AI trade.",
@@ -334,26 +348,5 @@
     "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic\u2019s research has added urgency to post-quantum migration",
     "source": "CNBC",
     "pub_iso": "2026-12-03T23:47:56+00:00"
-  },
-  {
-    "title": "Tesla\u2019s annual meeting covers everything under the sun \u2014 except what investors care about most",
-    "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
-    "summary": "Elon Musk discusses robot hands, \u201cmagic cats\u201d and the Cybercab, but the company doesn\u2019t share much new detail on SpaceX merger prospects.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-03T23:23:00+00:00"
-  },
-  {
-    "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
-    "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-    "summary": "\u201cShe had unmonitored access to their entire estate but denied taking anything.\u201d",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-03T23:15:00+00:00"
-  },
-  {
-    "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
-    "link": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html",
-    "summary": "A man who once lectured lawmakers about export controls was reduced to begging for just a few more words.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-03T23:12:17+00:00"
   }
 ]
