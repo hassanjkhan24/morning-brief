@@ -1,5 +1,26 @@
 [
   {
+    "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
+    "link": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
+    "summary": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-04T21:05:59+00:00"
+  },
+  {
+    "title": "OpenAI tells employees it must \u2018lean into the pressures\u2019 of being public company",
+    "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+    "summary": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-04T20:51:32+00:00"
+  },
+  {
+    "title": "AI isn\u2019t coming for your job. It\u2019s creating new ones instead.",
+    "link": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
+    "summary": "Maybe artificial intelligence has a human side after all: The new technology appears to creating more jobs for people than it\u2019s destroying.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-04T20:22:00+00:00"
+  },
+  {
     "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
     "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
     "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
@@ -488,19 +509,5 @@
     "summary": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
     "source": "CNBC",
     "pub_iso": "2026-12-04T03:51:41+00:00"
-  },
-  {
-    "title": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
-    "link": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
-    "summary": "Moody's cut Nike's senior unsecured rating to A3 from A2 and kept its outlook negative, citing a prolonged turnaround and pressure in Greater China.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-04T02:48:30+00:00"
-  },
-  {
-    "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
-    "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
-    "summary": "Anthropic\u2019s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-04T02:34:00+00:00"
   }
 ]
