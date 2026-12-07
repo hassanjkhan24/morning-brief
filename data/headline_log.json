@@ -1,5 +1,75 @@
 [
   {
+    "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
+    "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
+    "summary": "Mercedes-Benz workers agreed to work an extra 2.5 hours a week without pay under a tentative deal to keep the automaker\u2019s German factories open.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-07T13:49:33+00:00"
+  },
+  {
+    "title": "Tesla\u2019s stock slides as SpaceX merger talks are called off, but one analyst sees a \u2018silver lining\u2019",
+    "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+    "summary": "\u201cTesla\u2019s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,\u201d one analyst says.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-07T13:49:00+00:00"
+  },
+  {
+    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+    "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+    "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-07T13:46:18+00:00"
+  },
+  {
+    "title": "Lilly\u2019s newest weight-loss shot helped patients lose more weight than Zepbound",
+    "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
+    "summary": "The drug, which is called retatrutide, could produce $15 billion in sales in five years, according to one analyst.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-07T13:28:00+00:00"
+  },
+  {
+    "title": "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for next week\u2019s earnings",
+    "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+    "summary": "Micron\u2019s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-07T13:26:00+00:00"
+  },
+  {
+    "title": "In a slow job market, here's how volunteering can help you explore a new career",
+    "link": "https://www.cnbc.com/2026/12/07/volunteer-consulting-career-change.html",
+    "summary": "Volunteer consulting can help professionals test a career pivot, build skills and find structure after retirement.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-07T13:15:01+00:00"
+  },
+  {
+    "title": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
+    "link": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab?mod=mw_rss_topstories",
+    "summary": "Plus, what Wednesday\u2019s Fed decision could tell us about interest rates in 2027, what a 23-hour trading day means for investors, and how to process Tesla and SpaceX\u2019s suddenly shelved M&A talks.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-07T12:31:00+00:00"
+  },
+  {
+    "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+    "link": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+    "summary": "Retail traders who want the option to trade around the clock are a step closer to seeing that become a reality.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-07T12:28:57+00:00"
+  },
+  {
+    "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
+    "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+    "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-07T12:24:53+00:00"
+  },
+  {
+    "title": "What bitcoin\u2019s worst two-day loss on record signals for the S&P 500\u2019s next move",
+    "link": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories",
+    "summary": "Bitcoin pulled back from a fresh two-year low hit over the weekend and analysts are looking at what\u2019s next, as well as its relation to the S&P 500.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-07T12:23:00+00:00"
+  },
+  {
     "title": "Tesla\u2019s stock slides as SpaceX merger talks are called off",
     "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
     "summary": "Elon Musk had been seeking to join his two major companies.",
@@ -215,26 +285,5 @@
     "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
     "source": "CNBC",
     "pub_iso": "2026-12-06T20:23:06+00:00"
-  },
-  {
-    "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
-    "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-    "summary": "A new study that found moderate drinkers have a lower risk of death hasn\u2019t ended the debate over alcohol\u2019s purported health benefits.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-06T18:41:00+00:00"
-  },
-  {
-    "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-    "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-    "summary": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-06T18:39:00+00:00"
-  },
-  {
-    "title": "My wealthy brother and I split a $6,000 bill for our parents\u2019 Christmas flights and hotel 50/50. Is that fair?",
-    "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-    "summary": "\u201cMy costs last year came to $3,000, and they went straight onto my credit card.\u201d",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-06T18:30:00+00:00"
   }
 ]
