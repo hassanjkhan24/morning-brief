@@ -1,10 +1,45 @@
 [
   {
+    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+    "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+    "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-08T17:20:05+00:00"
+  },
+  {
+    "title": "Charter\u2019s stock is leading S&P 500 gainers, and Comcast\u2019s isn\u2019t far behind. Here\u2019s why.",
+    "link": "https://www.marketwatch.com/story/charters-stock-is-leading-s-p-500-gainers-and-comcasts-isnt-far-behind-heres-why-0fd40629?mod=mw_rss_topstories",
+    "summary": "AT&T\u2019s broadband stumble has sent shares of Charter and Comcast surging.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-08T17:19:00+00:00"
+  },
+  {
+    "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea?",
+    "link": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
+    "summary": "\u201cI\u2019ve been applying for jobs for the last year, but nothing has worked out.\u201d",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-08T17:11:00+00:00"
+  },
+  {
+    "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+    "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+    "summary": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-08T17:01:51+00:00"
+  },
+  {
     "title": "Chinese CEO charged in conspiracy to divert Nvidia tech to China",
     "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
     "summary": "",
     "source": "CNBC",
     "pub_iso": "2026-12-08T16:58:01+00:00"
+  },
+  {
+    "title": "Jim Cramer's advice on AMD shares \u2014 plus, J&J offers upbeat targets at investor day",
+    "link": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-advice-on-amd-plus-jjs-upbeat-targets-at-investor-day.html",
+    "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-08T16:54:37+00:00"
   },
   {
     "title": "Micron is gearing up for a historic stock-buyback push, \u2018but nobody believes it,\u2019 analyst says",
@@ -413,17 +448,17 @@
     "pub_iso": "2026-12-08T00:55:47+00:00"
   },
   {
+    "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+    "link": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+    "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-08T00:07:59+00:00"
+  },
+  {
     "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
     "link": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
     "summary": "With a SpaceX merger off the table at least for now, Tesla investors need other reasons to buy Elon Musk's automaker.",
     "source": "CNBC",
     "pub_iso": "2026-12-07T23:36:15+00:00"
-  },
-  {
-    "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-    "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
-    "summary": "It\u2019s been a tough start to December for investors. U.S. stocks fell again on Monday.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T23:06:00+00:00"
   }
 ]
