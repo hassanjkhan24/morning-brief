@@ -1,5 +1,68 @@
 [
   {
+    "title": "The U.S. government has aggressively sought rare earths for AI and defense. It\u2019s reportedly now seeking copper.",
+    "link": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
+    "summary": "The U.S. is reportedly in discussions with Glencore and a Canadian mining and exploration company to build a third copper smelter in the U.S.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-08T11:06:00+00:00"
+  },
+  {
+    "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+    "link": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+    "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-08T11:00:01+00:00"
+  },
+  {
+    "title": "The world\u2019s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
+    "link": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
+    "summary": "While JPMorgan remains \u2018constructive\u2019 on the global AI cycle, it acknowledges that risks are present, and the persistent threat of an AI capex slowdown is affecting how investors value markets",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-08T10:18:00+00:00"
+  },
+  {
+    "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+    "link": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+    "summary": "Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-08T10:10:20+00:00"
+  },
+  {
+    "title": "The real reason \u2018Sister, Sister\u2019 star Tamera Mowry-Housley is building her dream farm in Napa Valley",
+    "link": "https://www.marketwatch.com/story/the-real-reason-sister-sister-star-tamera-mowry-housley-is-building-her-dream-farm-in-napa-valley-d6544d5f?mod=mw_rss_topstories",
+    "summary": "\u201cSister, Sister\u201d star Tamera Mowry-Housley is in the midst of a major home project in Napa Valley, Calif., where she\u2019s building a farm for her family.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-08T10:04:00+00:00"
+  },
+  {
+    "title": "Joe Jonas has sold his luxury condo in Brooklyn\u2019s Olympia Dumbo tower for $6.5 million",
+    "link": "https://www.marketwatch.com/story/joe-jonas-has-sold-his-luxury-condo-in-brooklyns-olympia-dumbo-tower-for-6-5-million-a9275bd5?mod=mw_rss_topstories",
+    "summary": "Joe Jonas is saying goodbye to his speakeasy-inspired Brooklyn, N.Y., home after selling the 2,654-square-foot condominium for $6.5 million.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-08T10:02:00+00:00"
+  },
+  {
+    "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+    "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+    "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-08T10:00:01+00:00"
+  },
+  {
+    "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
+    "link": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories",
+    "summary": "The research service Citrini finds late filers subsequently see their stock struggle",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-08T09:06:00+00:00"
+  },
+  {
+    "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+    "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+    "summary": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-08T06:31:53+00:00"
+  },
+  {
     "title": "China\u2019s November imports grow at fastest pace in over five years, outpacing exports for second month",
     "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
     "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
@@ -40,6 +103,13 @@
     "summary": "China's first foreign astronaut mission underscores Beijing's growing space diplomacy as ISS retirement plans reshape access to orbit.",
     "source": "CNBC",
     "pub_iso": "2026-12-08T00:55:47+00:00"
+  },
+  {
+    "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+    "link": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+    "summary": "With a SpaceX merger off the table at least for now, Tesla investors need other reasons to buy Elon Musk's automaker.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-07T23:36:15+00:00"
   },
   {
     "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
@@ -201,306 +271,5 @@
     "summary": "Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.",
     "source": "MarketWatch",
     "pub_iso": "2026-12-07T17:34:00+00:00"
-  },
-  {
-    "title": "My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-    "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-    "summary": "\u201cI have a $700,000 investment account.\u201d",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T17:30:00+00:00"
-  },
-  {
-    "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-    "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-    "summary": "\u201cBetween my pension and Social Security, we have an income of about $7,600 a month.\u201d",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T17:00:00+00:00"
-  },
-  {
-    "title": "Eli Lilly unveils early data for monthly obesity drug, targets quarterly dosing for multiple treatments",
-    "link": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html",
-    "summary": "Lilly CEO David Ricks will speak to CNBC after the event ends on Monday.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T16:54:44+00:00"
-  },
-  {
-    "title": "The Fed is likely to raise interest rates on Dec. 9 \u2014 here's what that means for borrowers",
-    "link": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-    "summary": "The Federal Reserve is widely expected to raise its benchmark interest rate by a quarter percentage point at its December meeting.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T16:23:00+00:00"
-  },
-  {
-    "title": "Uncle Nearest whiskey founders charged in $250M fraud",
-    "link": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
-    "summary": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T16:18:36+00:00"
-  },
-  {
-    "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
-    "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-    "summary": "\u201cCombined, our accounts generate about $4,000 a month in bond and money-market interest.\u201d",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T16:15:00+00:00"
-  },
-  {
-    "title": "Will the U.S. government shut down this week? Here are the odds.",
-    "link": "https://www.marketwatch.com/story/will-the-u-s-government-shut-down-this-week-here-are-the-odds-6321c331?mod=mw_rss_topstories",
-    "summary": "Flight disruptions, economic data delays and more could result if funding lapses",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T16:14:00+00:00"
-  },
-  {
-    "title": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
-    "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-    "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T16:00:00+00:00"
-  },
-  {
-    "title": "Michael Jordan donates $20 million to NBA Players Legacy Fund",
-    "link": "https://www.cnbc.com/2026/12/07/michael-jordan-donates-20-million-to-nba-players-legacy-fund-.html",
-    "summary": "",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T15:52:45+00:00"
-  },
-  {
-    "title": "Buy any dip following the Fed meeting: The market has already done the central bank\u2019s job, analyst says",
-    "link": "https://www.marketwatch.com/story/buy-any-dip-following-the-fed-meeting-the-market-has-already-done-the-central-banks-job-analyst-says-1104d813?mod=mw_rss_topstories",
-    "summary": "Financial conditions have already tightened ahead of the Federal Reserve\u2019s next interest-rate decision, according to Morgan Stanley.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T15:51:00+00:00"
-  },
-  {
-    "title": "Moderate drinkers live longer than people who rarely drink, a new study shows. But it might have more to do with wealth than wine.",
-    "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-    "summary": "A new study that found moderate drinkers have a lower risk of death hasn\u2019t ended the debate over alcohol\u2019s purported health benefits.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T15:44:00+00:00"
-  },
-  {
-    "title": "Nvidia\u2019s stock drops as 10-Q delay raises fresh questions for investors",
-    "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
-    "summary": "Analysts will be looking out for additional risk factors and financial disclosures on Wednesday, which is the extended deadline for Nvidia\u2019s quarterly filing.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T15:39:00+00:00"
-  },
-  {
-    "title": "New York City Council to consider prediction market bills at Dec. 14 hearing",
-    "link": "https://www.cnbc.com/2026/12/07/prediction-markets-regulation-kalshi.html",
-    "summary": "New York City will hold hearings on prediction markets, following a report that individual traders on Kalshi lost money in aggregate while institutions gained.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T15:32:15+00:00"
-  },
-  {
-    "title": "Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX",
-    "link": "https://www.marketwatch.com/story/blue-origin-pulls-in-over-10-billion-from-nvidia-openai-and-others-in-bid-to-challenge-spacex-dcf6285b?mod=mw_rss_topstories",
-    "summary": "Jeff Bezos\u2019s space company just completed its first round of external financing.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T14:37:00+00:00"
-  },
-  {
-    "title": "Use Warren Buffett\u2019s powerful trick to explain complex ideas and project confidence, says expert",
-    "link": "https://www.cnbc.com/make-it/2026/12/07/warren-buffett-object-lesson-communication.html",
-    "summary": "Communication expert Dorie Clark calls it the \"object lesson\" strategy. Here's what it means \u2014 and exactly how to use it.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T14:34:01+00:00"
-  },
-  {
-    "title": "New York Times to acquire film review platform Letterboxd",
-    "link": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
-    "summary": "The New York Times Company announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T14:28:35+00:00"
-  },
-  {
-    "title": "Standard of living drops in retirement as emergency savings lag and costs climb",
-    "link": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories",
-    "summary": "35% of retirees reported saving much less than was needed for retirement, new research shows",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T14:00:00+00:00"
-  },
-  {
-    "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
-    "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
-    "summary": "Mercedes-Benz workers agreed to work an extra 2.5 hours a week without pay under a tentative deal to keep the automaker\u2019s German factories open.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T13:49:33+00:00"
-  },
-  {
-    "title": "Tesla\u2019s stock slides as SpaceX merger talks are called off, but one analyst sees a \u2018silver lining\u2019",
-    "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-    "summary": "\u201cTesla\u2019s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,\u201d one analyst says.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T13:49:00+00:00"
-  },
-  {
-    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-    "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-    "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T13:46:18+00:00"
-  },
-  {
-    "title": "Lilly\u2019s newest weight-loss shot helped patients lose more weight than Zepbound",
-    "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
-    "summary": "The drug, which is called retatrutide, could produce $15 billion in sales in five years, according to one analyst.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T13:28:00+00:00"
-  },
-  {
-    "title": "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for next week\u2019s earnings",
-    "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
-    "summary": "Micron\u2019s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T13:26:00+00:00"
-  },
-  {
-    "title": "In a slow job market, here's how volunteering can help you explore a new career",
-    "link": "https://www.cnbc.com/2026/12/07/volunteer-consulting-career-change.html",
-    "summary": "Volunteer consulting can help professionals test a career pivot, build skills and find structure after retirement.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T13:15:01+00:00"
-  },
-  {
-    "title": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
-    "link": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab?mod=mw_rss_topstories",
-    "summary": "Plus, what Wednesday\u2019s Fed decision could tell us about interest rates in 2027, what a 23-hour trading day means for investors, and how to process Tesla and SpaceX\u2019s suddenly shelved M&A talks.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T12:31:00+00:00"
-  },
-  {
-    "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-    "link": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
-    "summary": "Retail traders who want the option to trade around the clock are a step closer to seeing that become a reality.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T12:28:57+00:00"
-  },
-  {
-    "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
-    "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
-    "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T12:24:53+00:00"
-  },
-  {
-    "title": "What bitcoin\u2019s worst two-day loss on record signals for the S&P 500\u2019s next move",
-    "link": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories",
-    "summary": "Bitcoin pulled back from a fresh two-year low hit over the weekend and analysts are looking at what\u2019s next, as well as its relation to the S&P 500.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T12:23:00+00:00"
-  },
-  {
-    "title": "Tesla\u2019s stock slides as SpaceX merger talks are called off",
-    "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-    "summary": "Elon Musk had been seeking to join his two major companies.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T12:11:00+00:00"
-  },
-  {
-    "title": "SpaceX and Tesla terminate merger talks",
-    "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-    "summary": "",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T12:07:03+00:00"
-  },
-  {
-    "title": "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?",
-    "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
-    "summary": "The dollar is at its highest level since March 2025. Here\u2019s why the rally might not be over yet.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T12:06:00+00:00"
-  },
-  {
-    "title": "Plus-size clothing sales are falling as GLP-1 use grows: \u2018This is a real turning point.\u2019",
-    "link": "https://www.marketwatch.com/story/plus-size-clothing-sales-are-falling-as-glp-1-use-grows-this-is-a-real-turning-point-841dbc74?mod=mw_rss_topstories",
-    "summary": "\u201cIt\u2019s very difficult for plus-size retailers to capture that demand when people are changing sizes so rapidly,\u201d one analyst says.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T12:00:00+00:00"
-  },
-  {
-    "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-    "link": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
-    "summary": "Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T11:30:01+00:00"
-  },
-  {
-    "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
-    "link": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
-    "summary": "The test raises the stakes for Washington in the emerging area of military competition in space, including intercepting missiles from orbit.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T11:08:31+00:00"
-  },
-  {
-    "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
-    "link": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
-    "summary": "Asset managers entered Fed week heavily long the dollar, but November payrolls fell by 6,000, raising questions about the 2027 rate path.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T11:01:00+00:00"
-  },
-  {
-    "title": "Goldman Sachs says the next big AI winners won\u2019t be tech stocks. Look at these sectors instead.",
-    "link": "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories",
-    "summary": "Goldman Sachs thinks $1 trillion dollar buyback years  will become the new norm for the S&P 500 and investors will increasingly focus on those corporates with the robust cash flow to  conduct them",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T10:38:00+00:00"
-  },
-  {
-    "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-    "link": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
-    "summary": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T10:30:01+00:00"
-  },
-  {
-    "title": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. Were we cheated?",
-    "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-    "summary": "\u201cMy husband received $5,000, but I believe the rest of his family received more.\u201d",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T10:15:00+00:00"
-  },
-  {
-    "title": "Halle Berry sells her longtime Hollywood Hills mansion for $10.5 million \u2014 in just 7 weeks",
-    "link": "https://www.marketwatch.com/story/halle-berry-sells-her-longtime-hollywood-hills-mansion-for-10-5-million-in-just-7-weeks-f96fae15?mod=mw_rss_topstories",
-    "summary": "Halle Berry is bidding farewell to the Hollywood Hills mansion she owned for 21 years after selling it for $10.5 million\u2014just seven weeks after putting it on the market.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T10:02:00+00:00"
-  },
-  {
-    "title": "Kanye West lists posh Calabasas condo for $2.75 million amid foreclosure lawsuit",
-    "link": "https://www.marketwatch.com/story/kanye-west-lists-posh-calabasas-condo-for-2-75-million-amid-foreclosure-lawsuit-3ab97691?mod=mw_rss_topstories",
-    "summary": "Kanye West is attempting to sell with yet another piece of his sprawling real estate portfolio, while facing a foreclosure lawsuit over allegedly unpaid homeowners association fees.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-07T09:58:00+00:00"
-  },
-  {
-    "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
-    "link": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
-    "summary": "CIA Director John Ratcliffe said he expects Ukraine to withstand another winter and that U.S. intelligence points to little change on the frontline by spring.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T09:54:25+00:00"
-  },
-  {
-    "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is \u2018near the bottom\u2019",
-    "link": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
-    "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T09:54:11+00:00"
-  },
-  {
-    "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
-    "link": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
-    "summary": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T09:36:11+00:00"
-  },
-  {
-    "title": "\u2018Unfounded rumors\u2019: Binance CEO dismisses imminent quantum risk as bitcoin rebounds",
-    "link": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
-    "summary": "",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T09:00:33+00:00"
   }
 ]
