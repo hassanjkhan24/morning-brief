@@ -1,5 +1,68 @@
 [
   {
+    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+    "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+    "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-08T18:46:38+00:00"
+  },
+  {
+    "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+    "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
+    "summary": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-08T18:44:00+00:00"
+  },
+  {
+    "title": "NYC pied-\u00e0-terre tax: The biggest bills and taxpayers",
+    "link": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html",
+    "summary": "A Manhattan condo tower whose residents reportedly include Citadel CEO Ken Griffin is expected to be the largest taxpayer under the city's new pied-\u00e0-terre tax.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-08T18:33:07+00:00"
+  },
+  {
+    "title": "The right \u2014 and wrong \u2014 reasons to buy value stocks in 2027",
+    "link": "https://www.marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories",
+    "summary": "Value stocks this year have beaten growth stocks by the most in decades. But that doesn\u2019t mean much for what\u2019ll happen next year.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-08T18:30:00+00:00"
+  },
+  {
+    "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+    "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+    "summary": "\u201cThis is a luxury problem, I know, but I don\u2019t want to blow this opportunity.\u201d",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-08T18:30:00+00:00"
+  },
+  {
+    "title": "This alternative S&P 500 approach has beaten the market as the tech sector has struggled",
+    "link": "https://www.marketwatch.com/story/this-alternative-s-p-500-approach-has-beaten-the-market-as-the-tech-sector-has-struggled-1d937055?mod=mw_rss_topstories",
+    "summary": "An exchange-traded fund that weights the S&P 500 by revenue has performed much better than the benchmark stock index this year, especially during the fourth quarter.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-08T18:29:00+00:00"
+  },
+  {
+    "title": "A new batch of SpaceX shares will soon hit the market. Here\u2019s what to know about the next lockup expiration.",
+    "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
+    "summary": "Hundreds of millions of SpaceX shares are set to be unlocked for trading on Tuesday, but the stock\u2019s decline may limit any selling, according to one analyst.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-08T17:56:00+00:00"
+  },
+  {
+    "title": "DOJ charges Chinese executive working on Megaspeed\u2019s behalf of diverting Nvidia chips, with two others also accused",
+    "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+    "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chi",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-08T17:48:00+00:00"
+  },
+  {
+    "title": "Why the risks for a government shutdown this week are rising in Washington",
+    "link": "https://www.marketwatch.com/story/why-the-risks-for-a-government-shutdown-this-week-are-rising-in-washington-ba7a7864?mod=mw_rss_topstories",
+    "summary": "The chances of a government shutdown beginning this weekend are on the rise, meaning Americans could face travel disruptions, shuttered national parks and delays in getting benefits.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-08T17:30:00+00:00"
+  },
+  {
     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
     "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
     "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
@@ -439,26 +502,5 @@
     "summary": "For some foreign businesses, navigating geopolitical and economic uncertainty means using lessons from China to shape their global strategy.",
     "source": "CNBC",
     "pub_iso": "2026-12-08T01:46:07+00:00"
-  },
-  {
-    "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
-    "link": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
-    "summary": "China's first foreign astronaut mission underscores Beijing's growing space diplomacy as ISS retirement plans reshape access to orbit.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-08T00:55:47+00:00"
-  },
-  {
-    "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-    "link": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
-    "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-08T00:07:59+00:00"
-  },
-  {
-    "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
-    "link": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
-    "summary": "With a SpaceX merger off the table at least for now, Tesla investors need other reasons to buy Elon Musk's automaker.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-07T23:36:15+00:00"
   }
 ]
