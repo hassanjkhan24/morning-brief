@@ -1,5 +1,82 @@
 [
   {
+    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+    "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+    "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-09T21:31:05+00:00"
+  },
+  {
+    "title": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
+    "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+    "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It\u2019s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-09T21:23:00+00:00"
+  },
+  {
+    "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
+    "link": "https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
+    "summary": "Trump, a major tariff proponent, has imposed multiple import duties on Canada, one of the U.S.'s top trading partners and closest allies.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-09T21:17:47+00:00"
+  },
+  {
+    "title": "AI chip export controls added to defense bill with days before possible shutdown",
+    "link": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
+    "summary": "The push to impose new export controls comes on the heels of a ballooning Nvidia scandal, in which CEO Jensen Huang had an affair with an alleged Chinese spy.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-09T21:01:06+00:00"
+  },
+  {
+    "title": "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
+    "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+    "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-09T20:57:44+00:00"
+  },
+  {
+    "title": "COVID cases are spiking as a new \u2018perijove\u2019 variant looks \u2018primed to infect more people\u2019",
+    "link": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
+    "summary": "COVID, flu and RSV cases are all increasing right as the holiday season begins",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-09T20:55:00+00:00"
+  },
+  {
+    "title": "Microsoft\u2019s stock is having its worst day since February. Here\u2019s why.",
+    "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
+    "summary": "Analysts point to cybersecurity jitters and new cloud regulations in Europe.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-09T20:53:00+00:00"
+  },
+  {
+    "title": "How Lowe's plans to gain more market share in a slow housing market",
+    "link": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
+    "summary": "Lowe's said at its investor day on Wednesday that it's aiming to grow regardless of the slow housing market.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-09T20:48:20+00:00"
+  },
+  {
+    "title": "Micron\u2019s stock is bouncing back from a bruising selloff",
+    "link": "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories",
+    "summary": "The market \u201cis barely giving credit\u201d to long-term supply agreements that cushion the memory-chip maker against price volatility, an analyst says.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-09T20:33:00+00:00"
+  },
+  {
+    "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+    "link": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
+    "summary": "The Trump administration has been working closely with acting President Delcy Rodriguez, a senior insider in the authoritarian Maduro regime.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-09T20:26:38+00:00"
+  },
+  {
+    "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+    "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+    "summary": "OpenAI developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-09T20:04:11+00:00"
+  },
+  {
     "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
     "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
     "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
@@ -439,26 +516,5 @@
     "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
     "source": "MarketWatch",
     "pub_iso": "2026-12-09T04:08:00+00:00"
-  },
-  {
-    "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-    "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-    "summary": "Natalie Harp\u2019s email to Fed governors conveying Trump\u2019s views on interest rates shows the president escalating efforts to influence the central bank.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-09T03:01:08+00:00"
-  },
-  {
-    "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-    "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-    "summary": "\u201cBetween my pension and Social Security, we have an income of about $7,600 a month.\u201d",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-09T02:30:00+00:00"
-  },
-  {
-    "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-    "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-    "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-09T02:19:47+00:00"
   }
 ]
