@@ -1,5 +1,40 @@
 [
   {
+    "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+    "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+    "summary": "Natalie Harp\u2019s email to Fed governors conveying Trump\u2019s views on interest rates shows the president escalating efforts to influence the central bank.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-09T13:00:55+00:00"
+  },
+  {
+    "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+    "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+    "summary": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-09T13:00:01+00:00"
+  },
+  {
+    "title": "French biotech Inventiva stock falls 86% after liver disease trial setback",
+    "link": "https://www.cnbc.com/2026/12/09/inventiva-stock-mash-trial-biotech.html",
+    "summary": "Inventiva delayed Phase 3 results for its liver drug lanifibranor beyond the fourth quarter after noting that biopsy readings could not be reliably interpreted.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-09T12:44:52+00:00"
+  },
+  {
+    "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+    "link": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
+    "summary": "AI is accelerating cyberattacks and wealthy households are not prepared for it.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-09T12:23:48+00:00"
+  },
+  {
+    "title": "Options traders see historic earnings move for this Nvidia-linked giant",
+    "link": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
+    "summary": "Oracle options are implying an historically large move when it reports next week",
+    "source": "CNBC",
+    "pub_iso": "2026-12-09T12:21:29+00:00"
+  },
+  {
     "title": "The AI industry\u2019s era of \u2018tremendous self-policing\u2019 is over",
     "link": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
     "summary": "In the 10 weeks since President Trump hosted a lunch for leaders in AI, the regulatory outlook for those in attendance has dramatically stiffened.",
@@ -285,68 +320,5 @@
     "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
     "source": "MarketWatch",
     "pub_iso": "2026-12-08T19:12:00+00:00"
-  },
-  {
-    "title": "4 reasons inflation may have peaked",
-    "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
-    "summary": "Bond giant Pimco has made a bold contrarian call. Here\u2019s what investors need to consider.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-08T19:05:00+00:00"
-  },
-  {
-    "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-    "link": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-    "summary": "Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-08T19:01:06+00:00"
-  },
-  {
-    "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-    "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-    "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chi",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-08T18:58:00+00:00"
-  },
-  {
-    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-    "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-    "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-08T18:46:38+00:00"
-  },
-  {
-    "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-    "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
-    "summary": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-08T18:44:00+00:00"
-  },
-  {
-    "title": "NYC pied-\u00e0-terre tax: The biggest bills and taxpayers",
-    "link": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html",
-    "summary": "A Manhattan condo tower whose residents reportedly include Citadel CEO Ken Griffin is expected to be the largest taxpayer under the city's new pied-\u00e0-terre tax.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-08T18:33:07+00:00"
-  },
-  {
-    "title": "The right \u2014 and wrong \u2014 reasons to buy value stocks in 2027",
-    "link": "https://www.marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories",
-    "summary": "Value stocks this year have beaten growth stocks by the most in decades. But that doesn\u2019t mean much for what\u2019ll happen next year.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-08T18:30:00+00:00"
-  },
-  {
-    "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-    "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-    "summary": "\u201cThis is a luxury problem, I know, but I don\u2019t want to blow this opportunity.\u201d",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-08T18:30:00+00:00"
-  },
-  {
-    "title": "This alternative S&P 500 approach has beaten the market as the tech sector has struggled",
-    "link": "https://www.marketwatch.com/story/this-alternative-s-p-500-approach-has-beaten-the-market-as-the-tech-sector-has-struggled-1d937055?mod=mw_rss_topstories",
-    "summary": "An exchange-traded fund that weights the S&P 500 by revenue has performed much better than the benchmark stock index this year, especially during the fourth quarter.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-08T18:29:00+00:00"
   }
 ]
