@@ -1,5 +1,33 @@
 [
   {
+    "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+    "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+    "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI\u2019s debt lifeline.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-10T21:39:00+00:00"
+  },
+  {
+    "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+    "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+    "summary": "Bills to block AI chips from Nvidia and AMD being sold to China are stuck as Congress struggles to pass defense bill.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-10T21:36:33+00:00"
+  },
+  {
+    "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+    "link": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+    "summary": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm at her confirmation hearing on threats.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-10T21:14:53+00:00"
+  },
+  {
+    "title": "Michigan auto industry under pressure from China, Southern states",
+    "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
+    "summary": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-10T21:00:01+00:00"
+  },
+  {
     "title": "Trump Media\u2019s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal.",
     "link": "https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories",
     "summary": "Truth Social\u2019s parent company on Monday will hold a shareholder vote on a merger with a nuclear-fusion company.",
@@ -75,6 +103,13 @@
     "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
     "source": "MarketWatch",
     "pub_iso": "2026-12-10T19:21:00+00:00"
+  },
+  {
+    "title": "We're making two buys into Thursday's ugly tape \u2014 an AI name and a self-help story",
+    "link": "https://www.cnbc.com/investingclub/2026/12/10/were-making-two-buys-into-thursdays-ugly-tape-an-ai-name-and-a-self-help-story.html",
+    "summary": "We're putting our sizable cash position to work.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-10T19:18:03+00:00"
   },
   {
     "title": "Nasdaq, Cboe accelerate Wall Street\u2019s push into tokenized securities",
@@ -467,19 +502,5 @@
     "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
     "source": "CNBC",
     "pub_iso": "2026-12-10T07:24:51+00:00"
-  },
-  {
-    "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
-    "link": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
-    "summary": "Trump said \"the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!\"",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T03:25:23+00:00"
-  },
-  {
-    "title": "Nvidia\u2019s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-    "link": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-    "summary": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T03:13:46+00:00"
   }
 ]
