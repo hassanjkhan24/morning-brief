@@ -1,5 +1,40 @@
 [
   {
+    "title": "Mapping Nvidia's China problem: A visualization from the indictments",
+    "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+    "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijin",
+    "source": "CNBC",
+    "pub_iso": "2026-12-10T15:37:31+00:00"
+  },
+  {
+    "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+    "link": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+    "summary": "Nscale announced it would be delaying construction of a major data center in West Virginia.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-10T15:23:00+00:00"
+  },
+  {
+    "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+    "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+    "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-10T15:04:52+00:00"
+  },
+  {
+    "title": "Amazon taps Eric Schmidt\u2019s Relativity Space to launch next-gen internet satellites",
+    "link": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
+    "summary": "Amazon has looked to diversify its rocket partners as it races to spin up its Starlink competitor amid an industry-wide launch capacity crunch.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-10T15:00:01+00:00"
+  },
+  {
+    "title": "Millions of taxpayers still haven\u2019t received their refunds this year, just weeks before the new filing season starts",
+    "link": "https://www.marketwatch.com/story/millions-of-taxpayers-still-havent-received-their-refunds-this-year-just-weeks-before-the-new-filing-season-starts-b78fd961?mod=mw_rss_topstories",
+    "summary": "What\u2019s causing the months-long holdups, and what\u2019s in store for the future",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-10T15:00:00+00:00"
+  },
+  {
     "title": "Trump says Fed Chairman Warsh \u2018doesn\u2019t want to take on the board\u2019",
     "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
     "summary": "Trump's latest comments on the Fed's interest rate decision show him standing by chairman Kevin Warsh, even as he hints at new shades of discontent.",
@@ -19,6 +54,13 @@
     "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
     "source": "CNBC",
     "pub_iso": "2026-12-10T14:38:40+00:00"
+  },
+  {
+    "title": "Why Gen Z is choosing screen-free gifts this holiday season",
+    "link": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
+    "summary": "Nearly 80% of Gen Z consumers say they are drawn to nostalgic, screen-free gifts, according to PwC's Holiday Outlook survey.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-10T14:31:54+00:00"
   },
   {
     "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
@@ -47,6 +89,13 @@
     "summary": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists.",
     "source": "MarketWatch",
     "pub_iso": "2026-12-10T13:45:00+00:00"
+  },
+  {
+    "title": "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
+    "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+    "summary": "\u201cHe was with a man in a black suit, asking her to sign a document.\u201d",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-10T13:30:00+00:00"
   },
   {
     "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant\u2019s NYC network",
@@ -313,54 +362,5 @@
     "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
     "source": "CNBC",
     "pub_iso": "2026-12-09T21:42:42+00:00"
-  },
-  {
-    "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-    "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-    "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-09T21:38:45+00:00"
-  },
-  {
-    "title": "Micron\u2019s stock leads S&P 500 gainers as it rebounds from a bruising selloff",
-    "link": "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories",
-    "summary": "The market \u201cis barely giving credit\u201d to long-term supply agreements that cushion the memory-chip maker against price volatility, an analyst says.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-09T21:36:00+00:00"
-  },
-  {
-    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-    "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-    "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-09T21:31:05+00:00"
-  },
-  {
-    "title": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
-    "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-    "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It\u2019s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-09T21:23:00+00:00"
-  },
-  {
-    "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
-    "link": "https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
-    "summary": "Trump, a major tariff proponent, has imposed multiple import duties on Canada, one of the U.S.'s top trading partners and closest allies.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-09T21:17:47+00:00"
-  },
-  {
-    "title": "AI chip export controls added to defense bill with days before possible shutdown",
-    "link": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
-    "summary": "The push to impose new export controls comes on the heels of a ballooning Nvidia scandal, in which CEO Jensen Huang had an affair with an alleged Chinese spy.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-09T21:01:06+00:00"
-  },
-  {
-    "title": "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
-    "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-    "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-09T20:57:44+00:00"
   }
 ]
