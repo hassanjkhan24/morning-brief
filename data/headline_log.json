@@ -1,5 +1,12 @@
 [
   {
+    "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
+    "link": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
+    "summary": "IBM is holding its \"Quantum Day\" investor event and providing updates to investors on its quantum strategy.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-10T15:52:37+00:00"
+  },
+  {
     "title": "Mapping Nvidia's China problem: A visualization from the indictments",
     "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
     "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijin",
@@ -280,6 +287,13 @@
     "pub_iso": "2026-12-09T22:33:00+00:00"
   },
   {
+    "title": "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
+    "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+    "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-09T22:31:06+00:00"
+  },
+  {
     "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
     "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
     "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It\u2019s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
@@ -306,61 +320,5 @@
     "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
     "source": "MarketWatch",
     "pub_iso": "2026-12-09T22:24:00+00:00"
-  },
-  {
-    "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
-    "link": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
-    "summary": "The S&P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-09T22:10:00+00:00"
-  },
-  {
-    "title": "Nvidia files delayed 10-Q report after missing last week\u2019s deadline",
-    "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-    "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-09T22:07:57+00:00"
-  },
-  {
-    "title": "Principal outage: What to know as some customers can't access funds",
-    "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-    "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-09T22:06:30+00:00"
-  },
-  {
-    "title": "Congressional stock trading bans with GOP support up for House votes",
-    "link": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
-    "summary": "Congressional Republicans are racing to pass legislation to curb members of Congress and other government officials from profiting off the stock market.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-09T22:04:49+00:00"
-  },
-  {
-    "title": "Adobe\u2019s stock falls as weak outlook adds to the software sector\u2019s gloom",
-    "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-    "summary": "Software maker\u2019s revenue projections, growth rate are red flags for investors.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-09T21:55:00+00:00"
-  },
-  {
-    "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-    "link": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-    "summary": "Legislators and auto executives have said the ban is needed for national security reasons and to protect the American market from unfair business practices by China.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-09T21:54:43+00:00"
-  },
-  {
-    "title": "Broadcom\u2019s stock rises as the chip maker expects revenue to double",
-    "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-    "summary": "Broadcom issues an upbeat forecast that comes on the heels of 245% growth in AI chip revenue for the latest quarter.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-09T21:48:00+00:00"
-  },
-  {
-    "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-    "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-    "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
-    "source": "CNBC",
-    "pub_iso": "2026-12-09T21:42:42+00:00"
   }
 ]
