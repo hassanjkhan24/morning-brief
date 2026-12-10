@@ -1,5 +1,12 @@
 [
   {
+    "title": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
+    "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+    "summary": "Lawmakers on the House Select Committee on Intelligence are expected to grill Jensen Huang on his relationship with a suspected Chinese spy.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-10T17:25:08+00:00"
+  },
+  {
     "title": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
     "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
     "summary": "\u201cWe tried emailing his uncle to ask why we didn\u2019t get our money, but he won\u2019t call or email us back.\u201d",
@@ -12,6 +19,13 @@
     "summary": "Emboldened by the midterm elections, New York Governor Kathy Hochul and New York City Mayor Zohran Mamdani are proposing new tax hikes on the wealthy.",
     "source": "CNBC",
     "pub_iso": "2026-12-10T16:59:42+00:00"
+  },
+  {
+    "title": "Congress tries to squeeze chip export controls through year-end logjam",
+    "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+    "summary": "Chip export controls are stuck in the mire as Congress struggles to complete its work.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-10T16:53:07+00:00"
   },
   {
     "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
@@ -285,26 +299,5 @@
     "summary": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
     "source": "CNBC",
     "pub_iso": "2026-12-10T00:08:43+00:00"
-  },
-  {
-    "title": "House advances bill to curb congressional stock trading, with few legislative days left",
-    "link": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
-    "summary": "Congressional Republicans are racing to advance legislation to curb members of Congress and other government officials from profiting off the stock market.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-09T23:24:29+00:00"
-  },
-  {
-    "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already \u2018postquantum resilient\u2019",
-    "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
-    "summary": "Bitcoin\u2019s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-09T23:24:00+00:00"
-  },
-  {
-    "title": "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
-    "link": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
-    "summary": "CNBC's Jim Cramer said the short-term pain of higher interest rates is worth enduring if it means bringing inflation under control.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-09T23:17:22+00:00"
   }
 ]
