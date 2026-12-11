@@ -1,5 +1,89 @@
 [
   {
+    "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+    "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+    "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-11T15:49:38+00:00"
+  },
+  {
+    "title": "\u2018Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+    "link": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
+    "summary": "Football lovers are using the third quarter of the year to plug back into TV \u2014 and overturn historical cord-cutting trends.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-11T15:18:52+00:00"
+  },
+  {
+    "title": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
+    "link": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
+    "summary": "The multi-year run for growth stocks has ended in 2026. Is value investing back in a way that should stick with investors?",
+    "source": "CNBC",
+    "pub_iso": "2026-12-11T14:56:56+00:00"
+  },
+  {
+    "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+    "link": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+    "summary": "House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-11T14:46:51+00:00"
+  },
+  {
+    "title": "Senate set to take up funding bill, hours before government shutdown deadline",
+    "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+    "summary": "House and Senate Republicans had been at odds over whether to include additional priorities, like the NDAA and the farm bill, in the funding package.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-11T14:32:17+00:00"
+  },
+  {
+    "title": "Who is Gadi Eisenkot, Israel\u2019s new prime minister?",
+    "link": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
+    "summary": "Former military chief Gadi Eisenkot is Israel\u2019s new prime minister, replacing Benjamin Netanyahu after a narrow Knesset vote.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-11T14:28:19+00:00"
+  },
+  {
+    "title": "Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
+    "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+    "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-11T14:01:23+00:00"
+  },
+  {
+    "title": "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+    "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+    "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-11T13:57:11+00:00"
+  },
+  {
+    "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it\u2019s scrambling for financing",
+    "link": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+    "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-11T12:42:27+00:00"
+  },
+  {
+    "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+    "link": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
+    "summary": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-11T12:03:29+00:00"
+  },
+  {
+    "title": "Last-mile delivery companies gain ground as retailers diversify carriers",
+    "link": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
+    "summary": "The number of last-mile delivery companies has grown as more players have entered the market in a race to get packages to doorsteps as fast as possible.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-11T12:00:01+00:00"
+  },
+  {
+    "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+    "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+    "summary": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan\u2019s Canton, Mississippi, assembly plant.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-11T09:00:01+00:00"
+  },
+  {
     "title": "Quantumania: How quantum computers work and why they could threaten digital security",
     "link": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
     "summary": "Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.",
@@ -110,509 +194,5 @@
     "summary": "\u201cThis is a luxury problem, I know, but I don\u2019t want to blow this opportunity.\u201d",
     "source": "MarketWatch",
     "pub_iso": "2026-12-10T22:01:00+00:00"
-  },
-  {
-    "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-    "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
-    "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI\u2019s debt lifeline.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T21:39:00+00:00"
-  },
-  {
-    "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
-    "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-    "summary": "Bills to block AI chips from Nvidia and AMD being sold to China are stuck as Congress struggles to pass defense bill.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T21:36:33+00:00"
-  },
-  {
-    "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-    "link": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
-    "summary": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm at her confirmation hearing on threats.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T21:14:53+00:00"
-  },
-  {
-    "title": "Nvidia stock erases gains sparked by Jensen Huang\u2019s surprise return",
-    "link": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
-    "summary": "Jensen Huang's sudden rehiring at Nvidia last month sent the stock soaring. Less than three weeks later, that rally has been erased.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T21:03:54+00:00"
-  },
-  {
-    "title": "Michigan auto industry under pressure from China, Southern states",
-    "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
-    "summary": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T21:00:01+00:00"
-  },
-  {
-    "title": "Trump Media\u2019s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal.",
-    "link": "https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories",
-    "summary": "Truth Social\u2019s parent company on Monday will hold a shareholder vote on a merger with a nuclear-fusion company.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T21:00:00+00:00"
-  },
-  {
-    "title": "A rapid-fire update on all 32 stocks in our portfolio \u2014 including 8 to buy now",
-    "link": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html",
-    "summary": "We're reshaping our AI exposure as parts of the data center buildout that we once viewed as secular growth stories start to look more cyclical.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T20:58:39+00:00"
-  },
-  {
-    "title": "Skydance strikes exclusive partnership with James Cameron\u2019s Lightstorm",
-    "link": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
-    "summary": "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T20:48:22+00:00"
-  },
-  {
-    "title": "Defense act containing chip export controls fails to advance in House vote",
-    "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-    "summary": "Chip export controls are stuck in the mire as Congress struggles to complete its work.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T20:42:26+00:00"
-  },
-  {
-    "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
-    "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
-    "summary": "Huang\u2019s prepared remarks for House appearance reveal plans for a system that \u201cwould have addressed the diversion concerns raised about Megaspeed\u201d had they been in place earlier.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T20:19:00+00:00"
-  },
-  {
-    "title": "Art Basel Miami Beach sales signal a top-heavy art market",
-    "link": "https://www.cnbc.com/2026/12/10/art-basel-miami-beach-sales-signal-a-top-heavy-art-market.html",
-    "summary": "Sales at Art Basel Miami Beach highlight an increasingly bifurcated art market, with soaring prices at the top and weaker demand at the bottom.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T20:00:01+00:00"
-  },
-  {
-    "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-    "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-    "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T19:51:51+00:00"
-  },
-  {
-    "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
-    "link": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
-    "summary": "CoreWeave and other neocloud stocks are falling. Options traders are piling in",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T19:47:19+00:00"
-  },
-  {
-    "title": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
-    "link": "https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578?mod=mw_rss_topstories",
-    "summary": "It might be easier than you think to get your money back on impulse buys.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T19:40:00+00:00"
-  },
-  {
-    "title": "Time\u2019s \u2018Person of the Year\u2019 Dario Amodei is now the face of AI",
-    "link": "https://www.marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e?mod=mw_rss_topstories",
-    "summary": "Time chose Amodei \u2018for pioneering a new form of intelligence\u2019 and \u2018giving voice to the promise and the risks of this new age;\u2019 Editor-in-Chief Sam Jacobs wrote in a letter to readers",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T19:25:00+00:00"
-  },
-  {
-    "title": "Time magazine\u2019s person of the year Dario Amodei is now the face of AI",
-    "link": "https://www.marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e?mod=mw_rss_topstories",
-    "summary": "Time chose Amodei \u201cfor pioneering a new form of intelligence\u201d and \u201cgiving voice to the promise and the risks of this new age,\u201d the magazine\u2019s editor-in-chief, Sam Jacobs. wrote in a letter to readers.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T19:25:00+00:00"
-  },
-  {
-    "title": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
-    "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-    "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T19:21:00+00:00"
-  },
-  {
-    "title": "We're making two buys into Thursday's ugly tape \u2014 an AI name and a self-help story",
-    "link": "https://www.cnbc.com/investingclub/2026/12/10/were-making-two-buys-into-thursdays-ugly-tape-an-ai-name-and-a-self-help-story.html",
-    "summary": "We're putting our sizable cash position to work.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T19:18:03+00:00"
-  },
-  {
-    "title": "Nasdaq, Cboe accelerate Wall Street\u2019s push into tokenized securities",
-    "link": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
-    "summary": "Nasdaq and Cboe are advancing issuer-led tokenization plans for stocks and ETFs, with Nasdaq targeting a Q2 2027 venue launch.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T19:09:39+00:00"
-  },
-  {
-    "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
-    "link": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
-    "summary": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T19:04:09+00:00"
-  },
-  {
-    "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
-    "link": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
-    "summary": "Weakening bank stocks may flashing a red light ahead of a potential yield-curve inversion",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T19:03:00+00:00"
-  },
-  {
-    "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
-    "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-    "summary": "Lawmakers on the House Select Committee on Intelligence are expected to grill Nvidia's Jensen Huang on his relationship with a suspected Chinese spy.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T18:59:09+00:00"
-  },
-  {
-    "title": "Nvidia stock sinks below where it stood before Huang\u2019s surprise comeback",
-    "link": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
-    "summary": "Jensen Huang's sudden rehiring at Nvidia last month sent the stock soaring. Less than three weeks later, that rally has been erased.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T18:56:07+00:00"
-  },
-  {
-    "title": "Prediction markets whiff on Time \u2018Person of the Year\u2019 after Dario Amodei revealed as winner",
-    "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-    "summary": "Anthropic CEO Dario Amodei had just 1% chance of receiving the honor. New York City Zohran Mamdani had more than 90% odds.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T18:48:36+00:00"
-  },
-  {
-    "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-    "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-    "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T18:47:00+00:00"
-  },
-  {
-    "title": "Caterpillar\u2019s stock weighs down the Dow and shows that AI pressures extend far beyond tech",
-    "link": "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories",
-    "summary": "Latest stumble hits \u201calready uneasy\u201d investors, with Caterpillar\u2019s stock down 50% from its June high.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T18:41:00+00:00"
-  },
-  {
-    "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-    "link": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-    "summary": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T18:25:01+00:00"
-  },
-  {
-    "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-    "link": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
-    "summary": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T18:22:39+00:00"
-  },
-  {
-    "title": "Could you stomach a bitcoin-funded retirement right now?",
-    "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
-    "summary": "What crypto investors can teach us about whether to \u201csell or stay\u201d as prices fall off a cliff.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T18:21:00+00:00"
-  },
-  {
-    "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
-    "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
-    "summary": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them \u2014 usually for good reason.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T18:20:00+00:00"
-  },
-  {
-    "title": "\u2018I work full time\u2019: I\u2019m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
-    "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-    "summary": "\u201cI have $164,000 in equity in my home and own a piece of land valued at $60,000.\u201d",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T18:15:00+00:00"
-  },
-  {
-    "title": "Why the bull market is likely to survive the Fed\u2019s latest interest-rate hike",
-    "link": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967?mod=mw_rss_topstories",
-    "summary": "You may be surprised by the stock market\u2019s average return in the wake of past rate hikes",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T17:46:00+00:00"
-  },
-  {
-    "title": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
-    "link": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html",
-    "summary": "Many - including some on Wall Street - disagree with my $60 oil theory.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T17:43:33+00:00"
-  },
-  {
-    "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
-    "link": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
-    "summary": "Cyberattacks have disrupted state unemployment sites. Here\u2019s how to file a claim, protect your benefits and keep your data safe during the outage, experts say.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T17:39:54+00:00"
-  },
-  {
-    "title": "Nvidia\u2019s China problem: A map through the indictments",
-    "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-    "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijin",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T17:31:32+00:00"
-  },
-  {
-    "title": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
-    "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-    "summary": "Lawmakers on the House Select Committee on Intelligence are expected to grill Jensen Huang on his relationship with a suspected Chinese spy.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T17:25:08+00:00"
-  },
-  {
-    "title": "This \u2018mega backdoor\u2019 Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
-    "link": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
-    "summary": "Tax-savvy savers can funnel even more into their Roth retirement accounts next year.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T17:20:00+00:00"
-  },
-  {
-    "title": "Is tax-loss harvesting worth it as markets dip? Here\u2019s when this tax play makes sense.",
-    "link": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
-    "summary": "As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates \u2014 and hoping income-tax rules can soften 2026\u2019s rocky finish.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T17:09:00+00:00"
-  },
-  {
-    "title": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
-    "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-    "summary": "\u201cWe tried emailing his uncle to ask why we didn\u2019t get our money, but he won\u2019t call or email us back.\u201d",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T17:00:00+00:00"
-  },
-  {
-    "title": "Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani\u2019s plan",
-    "link": "https://www.cnbc.com/2026/12/10/wealthy-new-yorkers-could-face-a-nearly-55percent-tax-rate.html",
-    "summary": "Emboldened by the midterm elections, New York Governor Kathy Hochul and New York City Mayor Zohran Mamdani are proposing new tax hikes on the wealthy.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T16:59:42+00:00"
-  },
-  {
-    "title": "Congress tries to squeeze chip export controls through year-end logjam",
-    "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-    "summary": "Chip export controls are stuck in the mire as Congress struggles to complete its work.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T16:53:07+00:00"
-  },
-  {
-    "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
-    "link": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
-    "summary": "Maserati is planning a new Levante SUV for 2028 and a Quattroporte-inspired crossover for 2030.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T16:52:13+00:00"
-  },
-  {
-    "title": "Here's the inflation breakdown for November 2026 \u2014 in one chart",
-    "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
-    "summary": "The consumer price index declined in November on the back of lower gasoline prices. However, inflation rose for certain staples like food and electricity.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T16:46:10+00:00"
-  },
-  {
-    "title": "Has Nvidia reached \u2018peak negativity\u2019? Wall Street is divided as 10-Q lays bare the mounting risks.",
-    "link": "https://www.marketwatch.com/story/has-nvidia-reached-peak-negativity-wall-street-is-divided-as-10-q-lays-bare-the-mounting-risks-98d73d62?mod=mw_rss_topstories",
-    "summary": "Nvidia\u2019s delayed 10-Q included a more expansive discussion of governance and regulatory risks, and analysts are split on how manageable these issues will be.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T16:39:00+00:00"
-  },
-  {
-    "title": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
-    "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
-    "summary": "The Fed hiked its benchmark interest rate for the second time in 2026, and signaled more rate increases for next year",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T16:17:00+00:00"
-  },
-  {
-    "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-    "link": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-    "summary": "IBM is holding its \"Quantum Day\" investor event and providing updates to investors on its quantum strategy.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T15:52:37+00:00"
-  },
-  {
-    "title": "Affordability stress doesn\u2019t stay at home. Employers need to do more about it, CFP's CEO says",
-    "link": "https://www.cnbc.com/2026/12/10/financial-planning-employee-benefits.html",
-    "summary": "CFP Board CEO K. Dane Snowden says financial planning belongs in employee benefits, and money conversations and financial literacy can calm affordability fears.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T15:46:35+00:00"
-  },
-  {
-    "title": "Our top and bottom stocks over what has been a stunningly wild month in the market",
-    "link": "https://www.cnbc.com/investingclub/2026/12/10/our-top-and-bottom-stocks-over-what-has-been-a-stunningly-wild-month-in-the-market.html",
-    "summary": "We're looking back at the past four weeks ahead of Thursday's December Monthly Meeting livestream, which begins at noon ET.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T15:41:15+00:00"
-  },
-  {
-    "title": "Mapping Nvidia's China problem: A visualization from the indictments",
-    "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-    "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijin",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T15:37:31+00:00"
-  },
-  {
-    "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
-    "link": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
-    "summary": "Nscale announced it would be delaying construction of a major data center in West Virginia.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T15:23:00+00:00"
-  },
-  {
-    "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-    "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-    "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T15:04:52+00:00"
-  },
-  {
-    "title": "Amazon taps Eric Schmidt\u2019s Relativity Space to launch next-gen internet satellites",
-    "link": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
-    "summary": "Amazon has looked to diversify its rocket partners as it races to spin up its Starlink competitor amid an industry-wide launch capacity crunch.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T15:00:01+00:00"
-  },
-  {
-    "title": "Millions of taxpayers still haven\u2019t received their refunds this year, just weeks before the new filing season starts",
-    "link": "https://www.marketwatch.com/story/millions-of-taxpayers-still-havent-received-their-refunds-this-year-just-weeks-before-the-new-filing-season-starts-b78fd961?mod=mw_rss_topstories",
-    "summary": "What\u2019s causing the months-long holdups, and what\u2019s in store for the future",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T15:00:00+00:00"
-  },
-  {
-    "title": "Trump says Fed Chairman Warsh \u2018doesn\u2019t want to take on the board\u2019",
-    "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
-    "summary": "Trump's latest comments on the Fed's interest rate decision show him standing by chairman Kevin Warsh, even as he hints at new shades of discontent.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T14:49:43+00:00"
-  },
-  {
-    "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
-    "link": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html",
-    "summary": "Bitcoin was built on lack of trust in banks and faith in a new decentralized finance era. That's being tested by the crypto price decline, including in ETFs.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T14:47:26+00:00"
-  },
-  {
-    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-    "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-    "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T14:38:40+00:00"
-  },
-  {
-    "title": "Why Gen Z is choosing screen-free gifts this holiday season",
-    "link": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
-    "summary": "Nearly 80% of Gen Z consumers say they are drawn to nostalgic, screen-free gifts, according to PwC's Holiday Outlook survey.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T14:31:54+00:00"
-  },
-  {
-    "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
-    "link": "https://www.cnbc.com/investingclub/2026/12/10/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
-    "summary": "Stock futures are lower across the board this morning. Broadcom posts an amazing quarter.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T14:16:14+00:00"
-  },
-  {
-    "title": "Trump wants the world\u2019s lowest interest rates. Here\u2019s how Switzerland is staying at zero",
-    "link": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
-    "summary": "The Swiss National Bank held its key interest rate at 0% in its final monetary policy decision of 2026.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T14:05:17+00:00"
-  },
-  {
-    "title": "As Congress grills Nvidia\u2019s CEO, these lawmakers are estimated to be the biggest owners of the company\u2019s stock",
-    "link": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories",
-    "summary": "Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T13:46:00+00:00"
-  },
-  {
-    "title": "Gold failed as a safe haven in 2026 \u2014 Morgan Stanley still calls it the top commodity pick for 2027",
-    "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
-    "summary": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T13:45:00+00:00"
-  },
-  {
-    "title": "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
-    "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-    "summary": "\u201cHe was with a man in a black suit, asking her to sign a document.\u201d",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T13:30:00+00:00"
-  },
-  {
-    "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant\u2019s NYC network",
-    "link": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
-    "summary": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T13:26:08+00:00"
-  },
-  {
-    "title": "Five takeaways from Putin\u2019s four-hour press conference. From Ukraine to Coca-Cola",
-    "link": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
-    "summary": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine\u2019s eastern Donbas region \u201cimminently.\u201d",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T13:25:18+00:00"
-  },
-  {
-    "title": "\u2018I work full-time\u2019: I\u2019m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
-    "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-    "summary": "\u201cI have $164,000 in equity in my home and own a piece of land valued at $60,000.\u201d",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T13:15:00+00:00"
-  },
-  {
-    "title": "\u2018I\u2019m tired of being gouged\u2019: Buying an SUV could break my \u2018rate lock\u2019 and double my $1,700 car insurance. What can I do?",
-    "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-    "summary": "\u201cWe have been under a rate lock with a major car-insurance company for a couple of years.\u201d",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T13:15:00+00:00"
-  },
-  {
-    "title": "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
-    "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-    "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T13:08:42+00:00"
-  },
-  {
-    "title": "Broadcom\u2019s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
-    "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-    "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI-chip revenue for the latest quarter.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T13:07:00+00:00"
-  },
-  {
-    "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
-    "link": "https://www.cnbc.com/2026/12/10/how-the-wealthy-are-protecting-fortunes-from-ai-hackers.html",
-    "summary": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T12:55:37+00:00"
-  },
-  {
-    "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
-    "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
-    "summary": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T12:52:50+00:00"
-  },
-  {
-    "title": "Is AI finally catching up to Photoshop? Adobe\u2019s weak 2027 revenue outlook sends the stock lower.",
-    "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-    "summary": "Software maker\u2019s revenue projections, growth rate are red flags for investors.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-10T12:47:00+00:00"
-  },
-  {
-    "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-    "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-    "summary": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here\u2019s what fund investors should watch.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T12:42:37+00:00"
   }
 ]
