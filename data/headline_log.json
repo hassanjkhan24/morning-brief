@@ -1,6 +1,55 @@
 [
   {
+    "title": "Daylight saving push jeopardizes government funding deal",
+    "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+    "summary": "Sen. Rick Scott, R-Fla., wants a nationwide daylight saving time standard and said he won't agree to move government funding without a vote on his measure.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-11T19:53:01+00:00"
+  },
+  {
+    "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+    "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+    "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-11T19:52:02+00:00"
+  },
+  {
+    "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+    "link": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+    "summary": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-11T19:48:24+00:00"
+  },
+  {
+    "title": "Meta soars in a tough week for the market. What's going right there",
+    "link": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html",
+    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-11T19:23:22+00:00"
+  },
+  {
+    "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+    "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+    "summary": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-11T19:00:01+00:00"
+  },
+  {
+    "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+    "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+    "summary": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-11T18:52:51+00:00"
+  },
+  {
     "title": "TikTok\u2019s Tyler Gardner shares the key to rebalancing your portfolio \u2014 and it takes as little as 60 seconds",
+    "link": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
+    "summary": "You can tiptoe into investing with just a few dollars \u2014 but eventually you need a strategy for \u201creal wealth.\u201d",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-11T18:35:00+00:00"
+  },
+  {
+    "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio \u2014 and it takes as little as 60 seconds",
     "link": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
     "summary": "You can tiptoe into investing with just a few dollars \u2014 but eventually you need a strategy for \u201creal wealth.\u201d",
     "source": "MarketWatch",
@@ -320,26 +369,5 @@
     "summary": "Oil prices declined as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
     "source": "CNBC",
     "pub_iso": "2026-12-11T04:27:10+00:00"
-  },
-  {
-    "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-    "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-    "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-11T01:35:49+00:00"
-  },
-  {
-    "title": "Costco keeps its comeback alive, and we\u2019re raising our price target after a solid quarter",
-    "link": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
-    "summary": "It certainly looks like Costco has gotten back to its winning ways.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-11T01:16:12+00:00"
-  },
-  {
-    "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
-    "link": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
-    "summary": "Costco CEO Ron Vachris said a wave of panic buying in late October and early November drove increased foot traffic.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-11T00:56:16+00:00"
   }
 ]
