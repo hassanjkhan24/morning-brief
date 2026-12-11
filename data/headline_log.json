@@ -1,5 +1,12 @@
 [
   {
+    "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+    "link": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+    "summary": "Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-11T06:02:14+00:00"
+  },
+  {
     "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
     "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
     "summary": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
@@ -124,6 +131,13 @@
     "summary": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm at her confirmation hearing on threats.",
     "source": "CNBC",
     "pub_iso": "2026-12-10T21:14:53+00:00"
+  },
+  {
+    "title": "Nvidia stock erases gains sparked by Jensen Huang\u2019s surprise return",
+    "link": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
+    "summary": "Jensen Huang's sudden rehiring at Nvidia last month sent the stock soaring. Less than three weeks later, that rally has been erased.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-10T21:03:54+00:00"
   },
   {
     "title": "Michigan auto industry under pressure from China, Southern states",
@@ -593,19 +607,5 @@
     "summary": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here\u2019s what fund investors should watch.",
     "source": "CNBC",
     "pub_iso": "2026-12-10T12:42:37+00:00"
-  },
-  {
-    "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-    "link": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-    "summary": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T12:02:22+00:00"
-  },
-  {
-    "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-    "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
-    "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-10T12:00:01+00:00"
   }
 ]
