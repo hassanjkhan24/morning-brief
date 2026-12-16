@@ -1,5 +1,12 @@
 [
   {
+    "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+    "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+    "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-16T01:14:13+00:00"
+  },
+  {
     "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
     "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
     "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
@@ -341,12 +348,5 @@
     "summary": "This fund manager will avoid sectors whose revenues are determined by externalities \u2014 and bet against the stocks his firm has researched on the long side.",
     "source": "MarketWatch",
     "pub_iso": "2026-12-15T08:51:00+00:00"
-  },
-  {
-    "title": "Treasury yields steady as traders brace for wholesale inflation data",
-    "link": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
-    "summary": "Treasury yields steadied as traders looked ahead to the latest producer price inflation print for November.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-15T07:26:04+00:00"
   }
 ]
