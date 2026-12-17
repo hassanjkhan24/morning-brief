@@ -1,5 +1,40 @@
 [
   {
+    "title": "House votes to override Trump veto of Epstein files bill",
+    "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+    "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T15:55:22+00:00"
+  },
+  {
+    "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia\u2019s advanced chips at Senate hearing",
+    "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+    "summary": "Commerce secretary says an indictment is coming \u201cvery soon\u201d for former Megaspeed executive Alice Huang.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-17T15:47:00+00:00"
+  },
+  {
+    "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+    "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+    "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T15:40:36+00:00"
+  },
+  {
+    "title": "Nvidia\u2019s stock heads for its biggest gain since the day of Jensen Huang\u2019s return",
+    "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+    "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-17T15:35:00+00:00"
+  },
+  {
+    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+    "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+    "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T15:30:43+00:00"
+  },
+  {
     "title": "We planned a trip to Italy on our Social Security budget \u2014 and saved hundreds of dollars by using AI",
     "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
     "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
@@ -488,19 +523,5 @@
     "summary": "The pullback comes as Starbucks CEO Brian Niccol is increasingly confident about the company's trajectory after more than two years at the helm",
     "source": "CNBC",
     "pub_iso": "2026-12-16T22:08:35+00:00"
-  },
-  {
-    "title": "Micron\u2019s earnings report is expected to show major growth \u2014 but Wall Street is jittery",
-    "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
-    "summary": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-16T21:54:00+00:00"
-  },
-  {
-    "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-    "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
-    "summary": "The S&P 500 is down around 5% so far this month",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-16T21:41:00+00:00"
   }
 ]
