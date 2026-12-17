@@ -1,5 +1,26 @@
 [
   {
+    "title": "Milan-listed Stellantis shares fall nearly 5% as investors question turnaround strategy",
+    "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+    "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T11:05:28+00:00"
+  },
+  {
+    "title": "New York City Council votes on delivery bill Amazon has fought for months",
+    "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+    "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T11:00:01+00:00"
+  },
+  {
+    "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
+    "link": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
+    "summary": "Trump and Scott Bessent\u2019s involvement in Nvidia, Jensen Huang\u2019s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T10:30:01+00:00"
+  },
+  {
     "title": "\u2018I can afford it\u2019: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
     "summary": "\u201cMy wife thinks I would be foolish to give him the money.\u201d",
@@ -287,6 +308,13 @@
     "pub_iso": "2026-12-16T19:04:00+00:00"
   },
   {
+    "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
+    "link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
+    "summary": "The 18,000-seat venue will sit next to Universal's newest theme park, Epic Universe, in Orlando.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-16T19:02:28+00:00"
+  },
+  {
     "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
     "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
     "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
@@ -369,47 +397,5 @@
     "summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an \u201calready heavy\u201d backdrop for Nvidia investors.",
     "source": "MarketWatch",
     "pub_iso": "2026-12-16T17:16:00+00:00"
-  },
-  {
-    "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
-    "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
-    "summary": "United Airlines is appointing Vasu Raja, who was ousted from American in 2024, to run its loyalty program.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-16T17:00:01+00:00"
-  },
-  {
-    "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-    "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-    "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-16T16:57:30+00:00"
-  },
-  {
-    "title": "Micron\u2019s stock pops as the company reveals an $8.5 billion chip deal with Apple",
-    "link": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
-    "summary": "The iPhone maker has said that rising memory-chip costs have weighed on profitability.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-16T16:54:00+00:00"
-  },
-  {
-    "title": "\u2018I cannot get my head around spending\u2019: I retired at 45 with $5 million and no kids \u2014 yet I only splurge on business-class flights",
-    "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-    "summary": "It\u2019s not cheap to live without a care in the world.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-16T16:45:00+00:00"
-  },
-  {
-    "title": "Fed rate hikes may not quickly bring down inflation \u2014 and could damage the economy instead",
-    "link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
-    "summary": "The policy cannot act on the supply factors \u2014 military conflicts, trade wars, resource shortages \u2014 behind inflationary pressures.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-16T16:42:00+00:00"
-  },
-  {
-    "title": "Salesforce\u2019s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-    "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
-    "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-16T16:41:00+00:00"
   }
 ]
