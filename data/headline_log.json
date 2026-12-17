@@ -1,5 +1,26 @@
 [
   {
+    "title": "Bank of England holds interest rates at 4%, against expectations",
+    "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+    "summary": "",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T12:03:40+00:00"
+  },
+  {
+    "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+    "link": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+    "summary": "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T12:03:27+00:00"
+  },
+  {
+    "title": "Moderna\u2019s stock soars as cancer vaccine developed with Merck shows \u2018encouraging\u2019 results in bladder cancer",
+    "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+    "summary": "The companies shared an update about the Phase 2 trial on Thursday morning",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-17T11:55:00+00:00"
+  },
+  {
     "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
     "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
     "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
@@ -217,6 +238,13 @@
     "pub_iso": "2026-12-16T22:45:46+00:00"
   },
   {
+    "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
+    "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+    "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday\u2019s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-16T22:44:02+00:00"
+  },
+  {
     "title": "Micron\u2019s earnings report is expected to show major growth \u2014 but Wall Street is jittery",
     "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
     "summary": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
@@ -404,12 +432,5 @@
     "summary": "We know it\u2019s scary, but recent changes to federal loans mean now is the time to check on your repayment plan \u2014 no matter how long it\u2019s been",
     "source": "MarketWatch",
     "pub_iso": "2026-12-16T18:14:00+00:00"
-  },
-  {
-    "title": "How AI helped us plan a trip to Italy on our Social Security budget \u2014 and save hundreds of dollars",
-    "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-    "summary": "Using AI to hammer out accommodations, transportation, activities, tours and restaurants.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-16T18:04:00+00:00"
   }
 ]
