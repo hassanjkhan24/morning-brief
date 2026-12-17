@@ -1,5 +1,33 @@
 [
   {
+    "title": "European Central Bank follows Fed with interest rate hike",
+    "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+    "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T13:34:33+00:00"
+  },
+  {
+    "title": "Why the E.U. just fined TikTok $2 billion for acting like a \u2018slot machine\u2019 \u2014 and ordered it to kill infinite scroll",
+    "link": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
+    "summary": "The social media platform has been ordered to pay the largest fine given under the European Union\u2019s Digital Services Act.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-17T13:06:00+00:00"
+  },
+  {
+    "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+    "link": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
+    "summary": "\"Avengers: Doomsday,\" from Disney and Marvel, and \"Dune: Part Three\" from Warner Bros. both debut in theaters on Friday.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T12:55:01+00:00"
+  },
+  {
+    "title": "The two months that could shape Jensen Huang\u2019s future at Nvidia. Here\u2019s why Lutnick\u2019s testimony matters.",
+    "link": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
+    "summary": "What did Washington tell Nvidia before it cut off a chip customer in Singapore? Plus, why Wall Street is jittery about Micron\u2019s earnings and the retirement mistake costing Americans more than a billio",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-17T12:15:00+00:00"
+  },
+  {
     "title": "Bank of England holds interest rates at 4%, against expectations",
     "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
     "summary": "",
@@ -12,6 +40,27 @@
     "summary": "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.",
     "source": "CNBC",
     "pub_iso": "2026-12-17T12:03:27+00:00"
+  },
+  {
+    "title": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+    "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+    "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T12:00:01+00:00"
+  },
+  {
+    "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+    "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+    "summary": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T12:00:01+00:00"
+  },
+  {
+    "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+    "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+    "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T12:00:01+00:00"
   },
   {
     "title": "Moderna\u2019s stock soars as cancer vaccine developed with Merck shows \u2018encouraging\u2019 results in bladder cancer",
@@ -245,6 +294,13 @@
     "pub_iso": "2026-12-16T22:44:02+00:00"
   },
   {
+    "title": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
+    "link": "https://www.cnbc.com/investingclub/2026/12/16/cramer-starbucks-is-a-buy-as-shares-slide-and-business-momentum-builds.html",
+    "summary": "The pullback comes as Starbucks CEO Brian Niccol is increasingly confident about the company's trajectory after more than two years at the helm",
+    "source": "CNBC",
+    "pub_iso": "2026-12-16T22:08:35+00:00"
+  },
+  {
     "title": "Micron\u2019s earnings report is expected to show major growth \u2014 but Wall Street is jittery",
     "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
     "summary": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
@@ -341,96 +397,5 @@
     "summary": "The Muse co-founder Kathryn Minshew explores what Jensen Huang\u2019s return to Nvidia says about CEO power and offers a better way forward for corporate leadership.",
     "source": "CNBC",
     "pub_iso": "2026-12-16T19:40:34+00:00"
-  },
-  {
-    "title": "A massive trade just happened in Anthropic. Watch Options Action live",
-    "link": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
-    "summary": "One of the biggest options trade of the day involved a bullish roll on Anthropic",
-    "source": "CNBC",
-    "pub_iso": "2026-12-16T19:31:42+00:00"
-  },
-  {
-    "title": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
-    "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
-    "summary": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-16T19:16:36+00:00"
-  },
-  {
-    "title": "Missed RMDs cost Americans over $1 billion a year. Here\u2019s an easy fix.",
-    "link": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
-    "summary": "A missed RMD costs the average person more than $1,000 in IRS penalties that could be avoided.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-16T19:12:00+00:00"
-  },
-  {
-    "title": "Missed retirement withdrawals cost Americans over $1 billion a year. Here\u2019s an easy fix.",
-    "link": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
-    "summary": "A missed RMD costs the average person more than $1,000 in IRS penalties that could be avoided.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-16T19:12:00+00:00"
-  },
-  {
-    "title": "Here\u2019s how to get your spark back at work",
-    "link": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
-    "summary": "U.S. worker engagement fell to 29% this year \u2014 the lowest it\u2019s been since 2011.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-16T19:04:00+00:00"
-  },
-  {
-    "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
-    "link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
-    "summary": "The 18,000-seat venue will sit next to Universal's newest theme park, Epic Universe, in Orlando.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-16T19:02:28+00:00"
-  },
-  {
-    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-    "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-    "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-16T18:52:01+00:00"
-  },
-  {
-    "title": "Bond-market warnings about an economic slowdown are growing louder by the day",
-    "link": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
-    "summary": "Credit spreads are pushing higher, as pain in markets spreads beyond stocks.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-16T18:49:00+00:00"
-  },
-  {
-    "title": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
-    "link": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
-    "summary": "Is bitcoin\u2019s slump an AI-driven existential threat or just normal market noise?",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-16T18:30:00+00:00"
-  },
-  {
-    "title": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
-    "link": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html",
-    "summary": "Mike Khouw shows how a January put spread on QQQ could cushion a further tech sell-off, with protection capped below the lower strike.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-16T18:19:10+00:00"
-  },
-  {
-    "title": "Don\u2019t blame your doctor for being burned out and distracted. Take these steps instead to make sure you\u2019re heard.",
-    "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
-    "summary": "I\u2019m an ER doctor. When I needed care, I felt gaslit in the exam room. Here\u2019s what I\u2019ll do next time.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-16T18:19:00+00:00"
-  },
-  {
-    "title": "Is bitcoin\u2019s slump an AI-driven existential threat or just normal market noise?",
-    "link": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
-    "summary": "Bitcoin is trading 31% below its fair-value estimate. Why contrarians see a buying opportunity.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-16T18:19:00+00:00"
-  },
-  {
-    "title": "My best friend paused paying off her $61,000 in student loans for years. Here\u2019s what experts say she should do.",
-    "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
-    "summary": "We know it\u2019s scary, but recent changes to federal loans mean now is the time to check on your repayment plan \u2014 no matter how long it\u2019s been",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-16T18:14:00+00:00"
   }
 ]
