@@ -1,5 +1,26 @@
 [
   {
+    "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+    "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+    "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T13:56:54+00:00"
+  },
+  {
+    "title": "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+    "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+    "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T13:53:21+00:00"
+  },
+  {
+    "title": "The soup aisle is getting a makeover thanks to America\u2019s unyielding quest for protein",
+    "link": "https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories",
+    "summary": "Major food brands are packing healthier ingredients into their soups as they try to turn the category into an all-weather option for protein-hungry consumers.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-17T13:43:00+00:00"
+  },
+  {
     "title": "European Central Bank follows Fed with interest rate hike",
     "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
     "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
@@ -96,6 +117,13 @@
     "summary": "",
     "source": "CNBC",
     "pub_iso": "2026-12-17T11:20:35+00:00"
+  },
+  {
+    "title": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
+    "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+    "summary": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T11:08:12+00:00"
   },
   {
     "title": "Milan-listed Stellantis shares fall nearly 5% as investors question turnaround strategy",
@@ -245,6 +273,13 @@
     "pub_iso": "2026-12-17T00:01:01+00:00"
   },
   {
+    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+    "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+    "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-16T23:48:39+00:00"
+  },
+  {
     "title": "\u2018We were basically flying blind\u2019 \u2014 Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
     "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
     "summary": "Options traders who favor the platform said the outage made it difficult to manage their positions",
@@ -390,12 +425,5 @@
     "summary": "One of the biggest options trade of the day involved a bullish roll on Anthropic",
     "source": "CNBC",
     "pub_iso": "2026-12-16T20:02:07+00:00"
-  },
-  {
-    "title": "Kathryn Minshew: Jensen Huang isn\u2019t the problem with corporate America, he\u2019s a symptom",
-    "link": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
-    "summary": "The Muse co-founder Kathryn Minshew explores what Jensen Huang\u2019s return to Nvidia says about CEO power and offers a better way forward for corporate leadership.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-16T19:40:34+00:00"
   }
 ]
