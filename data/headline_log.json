@@ -1,5 +1,12 @@
 [
   {
+    "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+    "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+    "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T07:29:23+00:00"
+  },
+  {
     "title": "Wall Street is growing wary of AI debt. Here\u2019s what it will still finance",
     "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
     "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
@@ -565,33 +572,5 @@
     "summary": "When you\u2019re planning for yourself, you might choose a trust instead to protect your heirs.",
     "source": "MarketWatch",
     "pub_iso": "2026-12-16T13:32:00+00:00"
-  },
-  {
-    "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
-    "link": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
-    "summary": "\u201cThe world has changed, and Big Tech dividend policy should change with it,\u201d notes an analyst at DataTrek.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-16T13:04:00+00:00"
-  },
-  {
-    "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
-    "link": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-    "summary": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services business.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-16T13:00:01+00:00"
-  },
-  {
-    "title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here\u2019s the possible danger to markets.",
-    "link": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
-    "summary": "The Commerce Secretary is widely seen as being at risk of getting pushed out of his post.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-16T13:00:00+00:00"
-  },
-  {
-    "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-    "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-    "summary": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-16T12:48:14+00:00"
   }
 ]
