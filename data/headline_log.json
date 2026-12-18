@@ -1,5 +1,26 @@
 [
   {
+    "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+    "link": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+    "summary": "Shares could pop despite expiring lock-ups and hedge fund dumping.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-18T13:39:23+00:00"
+  },
+  {
+    "title": "Nvidia is making AI cloud providers police their customers\u2019 customer, documents show",
+    "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+    "summary": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-18T13:21:41+00:00"
+  },
+  {
+    "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "summary": "\u201cI\u2019m referring to banks and other institutions being cyber attacked, not me being scammed personally.\u201d",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-18T13:15:00+00:00"
+  },
+  {
     "title": "Darden Restaurants\u2019 sales rise 6% as Olive Garden bounces back",
     "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
     "summary": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
@@ -57,6 +78,13 @@
   },
   {
     "title": "AI profits are \u2018on steroids,\u2019 and it\u2019s going to be bad news if there\u2019s a decline in spending, says famed short seller",
+    "link": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
+    "summary": "Jim Chanos said the funding of artificial intelligence is currently mirroring dot-com era financing.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-18T11:40:00+00:00"
+  },
+  {
+    "title": "AI profits are \u2018on steroids,\u2019 and bad news is around the corner if there\u2019s a decline in spending, says famed short seller",
     "link": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
     "summary": "Jim Chanos said the funding of artificial intelligence is currently mirroring dot-com era financing.",
     "source": "MarketWatch",
@@ -278,19 +306,5 @@
     "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
     "source": "CNBC",
     "pub_iso": "2026-12-17T19:40:59+00:00"
-  },
-  {
-    "title": "Nvidia options did something interesting during Lutnick's testimony",
-    "link": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
-    "summary": "Traders' response to Commerce Secretary Howard Lutnick's testimony to congress could not be more different than during Nvidia CEO Jensen Huang's two weeks ago, judging by options flows around Nvidia",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T19:19:18+00:00"
-  },
-  {
-    "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
-    "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-    "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T19:15:04+00:00"
   }
 ]
