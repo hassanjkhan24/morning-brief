@@ -1,5 +1,124 @@
 [
   {
+    "title": "CD sales are surging \u2014 here's why Gen Z are driving a physical music revival",
+    "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+    "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-18T06:00:02+00:00"
+  },
+  {
+    "title": "How managers can coach their teams as AI changes the job",
+    "link": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+    "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-18T05:01:01+00:00"
+  },
+  {
+    "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+    "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+    "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric \u2014 which excludes fresh food and energy \u2014 held steady at 2.2%.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-18T03:58:03+00:00"
+  },
+  {
+    "title": "Nike tests Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest",
+    "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+    "summary": "Revenue drops again, with particular weakness in Greater China.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-18T02:46:00+00:00"
+  },
+  {
+    "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+    "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+    "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-18T01:48:52+00:00"
+  },
+  {
+    "title": "Micron\u2019s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+    "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+    "summary": "Micron\u2019s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-18T01:07:00+00:00"
+  },
+  {
+    "title": "Elon Musk, SpaceXSI sued over Maryland man\u2019s gambling addiction, suicide",
+    "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+    "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T23:33:36+00:00"
+  },
+  {
+    "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+    "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+    "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T23:21:06+00:00"
+  },
+  {
+    "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+    "link": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+    "summary": "It's the first approval of a product that combines GLP-1 \u2013 the active ingredient in Novo's Wegovy \u2013 with another compound that targets the amylin pathway.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T23:15:12+00:00"
+  },
+  {
+    "title": "Chip stocks just entered a new bull market. Here\u2019s what history says could happen next.",
+    "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+    "summary": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-17T23:11:00+00:00"
+  },
+  {
+    "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+    "link": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
+    "summary": "Glemway, Novo\u2019s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-17T23:07:00+00:00"
+  },
+  {
+    "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here\u2019s what it means for Social Security.",
+    "link": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
+    "summary": "Census data flash a warning sign for an aging America",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-17T22:51:00+00:00"
+  },
+  {
+    "title": "Nvidia\u2019s stock books its biggest gain since the day of Jensen Huang\u2019s return as CEO",
+    "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+    "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-17T21:44:00+00:00"
+  },
+  {
+    "title": "NYC Council passes delivery bill that targets Amazon\u2019s package network",
+    "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+    "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T21:33:21+00:00"
+  },
+  {
+    "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+    "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+    "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T21:15:30+00:00"
+  },
+  {
+    "title": "Nvidia options did something interesting during Lutnick's testimony",
+    "link": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
+    "summary": "Traders' response to Commerce Secretary Howard Lutnick's testimony to congress could not be more different than during Nvidia CEO Jensen Huang's two weeks ago, judging by options flows around Nvidia",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T19:19:18+00:00"
+  },
+  {
+    "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
+    "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+    "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T19:15:04+00:00"
+  },
+  {
     "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
     "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
     "summary": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.",
@@ -341,208 +460,5 @@
     "summary": "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.",
     "source": "CNBC",
     "pub_iso": "2026-12-17T12:03:27+00:00"
-  },
-  {
-    "title": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
-    "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-    "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T12:00:01+00:00"
-  },
-  {
-    "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-    "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-    "summary": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T12:00:01+00:00"
-  },
-  {
-    "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-    "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-    "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T12:00:01+00:00"
-  },
-  {
-    "title": "Moderna\u2019s stock soars as cancer vaccine developed with Merck shows \u2018encouraging\u2019 results in bladder cancer",
-    "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-    "summary": "The companies shared an update about the Phase 2 trial on Thursday morning",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-17T11:55:00+00:00"
-  },
-  {
-    "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
-    "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-    "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T11:40:02+00:00"
-  },
-  {
-    "title": "Amazon\u2019s CEO says AWS can become a $1 trillion business \u2014 if it can stomach a $220 billion bill first",
-    "link": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
-    "summary": "Andy Jassy, chief executive of Amazon said AWS and the company\u2019s retail business could both deliver annual revenue of $1 trillion in the next 10 to 20 years.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-17T11:26:00+00:00"
-  },
-  {
-    "title": "Bond investors aren\u2019t getting paid enough for deficit risks and the AI debt market is \u2018shaky,\u2019 warns the founder of a $21 billion hedge fund",
-    "link": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
-    "summary": "Investors in bonds are getting far too little compensation for the risks they\u2019re taking given ballooning deficits and sticky inflation, the founder of a $21 billion hedge-fund manager says.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-17T11:26:00+00:00"
-  },
-  {
-    "title": "TikTok fined $2 billion by EU over \u2018harmful\u2019 addictive app design",
-    "link": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
-    "summary": "",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T11:20:35+00:00"
-  },
-  {
-    "title": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
-    "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
-    "summary": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T11:08:12+00:00"
-  },
-  {
-    "title": "Milan-listed Stellantis shares fall nearly 5% as investors question turnaround strategy",
-    "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-    "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T11:05:28+00:00"
-  },
-  {
-    "title": "New York City Council votes on delivery bill Amazon has fought for months",
-    "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-    "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T11:00:01+00:00"
-  },
-  {
-    "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
-    "link": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
-    "summary": "Trump and Scott Bessent\u2019s involvement in Nvidia, Jensen Huang\u2019s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T10:30:01+00:00"
-  },
-  {
-    "title": "\u2018I can afford it\u2019: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
-    "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-    "summary": "\u201cMy wife thinks I would be foolish to give him the money.\u201d",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-17T10:15:00+00:00"
-  },
-  {
-    "title": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
-    "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-    "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T10:12:39+00:00"
-  },
-  {
-    "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-    "link": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
-    "summary": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T10:00:01+00:00"
-  },
-  {
-    "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
-    "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
-    "summary": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-17T09:51:00+00:00"
-  },
-  {
-    "title": "Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
-    "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-    "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T08:56:23+00:00"
-  },
-  {
-    "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
-    "link": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
-    "summary": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T08:01:06+00:00"
-  },
-  {
-    "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
-    "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-    "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T07:29:23+00:00"
-  },
-  {
-    "title": "Wall Street is growing wary of AI debt. Here\u2019s what it will still finance",
-    "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-    "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T06:00:01+00:00"
-  },
-  {
-    "title": "Small businesses are betting against their own losses. Here\u2019s how it could pay off",
-    "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-    "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T05:07:40+00:00"
-  },
-  {
-    "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-    "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-    "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T03:52:12+00:00"
-  },
-  {
-    "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
-    "link": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
-    "summary": "Singapore\u2019s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China\u2019s robotics industry faces a shakeout.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T03:40:41+00:00"
-  },
-  {
-    "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-    "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-    "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T01:34:16+00:00"
-  },
-  {
-    "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-    "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-    "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T01:22:57+00:00"
-  },
-  {
-    "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
-    "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-    "summary": "\u201cMy wife loves it and calls it her happy place.\u201d",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-17T01:16:00+00:00"
-  },
-  {
-    "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-    "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-    "summary": "\u201cHe currently rents and has $30,000 in debt, which isn\u2019t unusual for someone his age.\u201d",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-17T01:15:00+00:00"
-  },
-  {
-    "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
-    "link": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
-    "summary": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T01:14:18+00:00"
-  },
-  {
-    "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-    "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-    "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T00:52:38+00:00"
   }
 ]
