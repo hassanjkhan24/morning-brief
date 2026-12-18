@@ -1,5 +1,19 @@
 [
   {
+    "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+    "link": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+    "summary": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-18T10:01:37+00:00"
+  },
+  {
+    "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+    "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+    "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-18T09:54:53+00:00"
+  },
+  {
     "title": "The \u2018leading indicator of leading indicators\u2019 is flashing warning signs for profit growth next year",
     "link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
     "summary": "The \u201cleading indicator of leading indicators\u201d is flashing a warning sign over profit growth next year, a team of quantitative analysts say.",
@@ -126,6 +140,13 @@
     "pub_iso": "2026-12-17T22:51:00+00:00"
   },
   {
+    "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+    "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+    "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T22:15:31+00:00"
+  },
+  {
     "title": "Nvidia\u2019s stock books its biggest gain since the day of Jensen Huang\u2019s return as CEO",
     "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
     "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
@@ -145,6 +166,13 @@
     "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
     "source": "CNBC",
     "pub_iso": "2026-12-17T21:15:30+00:00"
+  },
+  {
+    "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+    "link": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+    "summary": "Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-17T20:56:22+00:00"
   },
   {
     "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
@@ -236,33 +264,5 @@
     "summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
     "source": "CNBC",
     "pub_iso": "2026-12-17T16:18:27+00:00"
-  },
-  {
-    "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-    "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-    "summary": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T16:04:38+00:00"
-  },
-  {
-    "title": "We're adding to our position in a consumer stock that's out of favor",
-    "link": "https://www.cnbc.com/investingclub/2026/12/17/were-adding-to-our-position-in-a-consumer-stock-thats-out-of-favor-.html",
-    "summary": "The purchase will help us lower our cost basis in one of our newer stocks.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T16:04:24+00:00"
-  },
-  {
-    "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
-    "link": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
-    "summary": "Everyday costs and shorter-term goals make saving for the future difficult for Gen Z and millennials",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-17T16:00:00+00:00"
-  },
-  {
-    "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
-    "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-    "summary": "The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment bo",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-17T15:57:00+00:00"
   }
 ]
