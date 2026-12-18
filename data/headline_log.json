@@ -1,5 +1,26 @@
 [
   {
+    "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
+    "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+    "summary": "\u201cShe makes $40,000 a year, and I make close to $150,000.\u201d",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-18T15:18:00+00:00"
+  },
+  {
+    "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
+    "link": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
+    "summary": "Everyday costs and shorter-term goals make saving for the future difficult for Gen Z and millennials",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-18T15:17:00+00:00"
+  },
+  {
+    "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+    "link": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+    "summary": "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-18T15:08:54+00:00"
+  },
+  {
     "title": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
     "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
     "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
@@ -70,6 +91,13 @@
     "pub_iso": "2026-12-18T13:57:00+00:00"
   },
   {
+    "title": "Nvidia is making AI cloud providers police their customers\u2019 customers, documents show",
+    "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+    "summary": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-18T13:49:13+00:00"
+  },
+  {
     "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
     "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
     "summary": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
@@ -82,6 +110,13 @@
     "summary": "Shares could pop despite expiring lock-ups and hedge fund dumping.",
     "source": "CNBC",
     "pub_iso": "2026-12-18T13:39:23+00:00"
+  },
+  {
+    "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
+    "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+    "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+    "source": "CNBC",
+    "pub_iso": "2026-12-18T13:33:23+00:00"
   },
   {
     "title": "Nvidia is making AI cloud providers police their customers\u2019 customer, documents show",
@@ -348,19 +383,5 @@
     "summary": "SpaceX\u2019s federal contracts have surged under Trump as Defense Secretary Pete Hegseth has tapped Elon Musk to help shape the Pentagon\u2019s technology strategy.",
     "source": "CNBC",
     "pub_iso": "2026-12-17T21:40:31+00:00"
-  },
-  {
-    "title": "NYC Council passes delivery bill that targets Amazon\u2019s package network",
-    "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-    "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T21:33:21+00:00"
-  },
-  {
-    "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-    "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
-    "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-17T21:15:30+00:00"
   }
 ]
