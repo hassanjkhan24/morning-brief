@@ -1,5 +1,40 @@
 [
   {
+    "title": "10-year Treasury retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
+    "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+    "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-21T16:40:37+00:00"
+  },
+  {
+    "title": "AST SpaceMobile\u2019s stock just got a huge boost from America\u2019s biggest wireless carriers",
+    "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+    "summary": "A joint venture between AT&T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-21T16:35:00+00:00"
+  },
+  {
+    "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+    "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+    "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-21T16:34:10+00:00"
+  },
+  {
+    "title": "Washington\u2019s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+    "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+    "summary": "The House is voting on an export-controls package after the Senate gave its OK over the weekend.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-21T16:10:00+00:00"
+  },
+  {
+    "title": "Here's why Jim Cramer sees a buying opportunity as Micron shares slide",
+    "link": "https://www.cnbc.com/investingclub/2026/12/21/heres-why-jim-cramer-sees-a-buying-opportunity-as-micron-shares-slide.html",
+    "summary": "Micron fell more than 2% on Monday, extending Friday's 6% decline despite the company delivering strong quarterly results and guidance Thursday evening.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-21T16:08:43+00:00"
+  },
+  {
     "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
     "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
     "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
@@ -299,12 +334,5 @@
     "summary": "There are meaningless technical indicators, and there are meaningful ones.",
     "source": "CNBC",
     "pub_iso": "2026-12-20T23:45:53+00:00"
-  },
-  {
-    "title": "SpaceX aborts Starship test flight due to fuel leak",
-    "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-    "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-20T22:39:30+00:00"
   }
 ]
