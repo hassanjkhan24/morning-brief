@@ -1,5 +1,12 @@
 [
   {
+    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+    "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+    "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-21T21:37:21+00:00"
+  },
+  {
     "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
     "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
     "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
@@ -523,12 +530,5 @@
     "summary": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
     "source": "MarketWatch",
     "pub_iso": "2026-12-21T04:11:00+00:00"
-  },
-  {
-    "title": "Nvidia customer Megaspeed could face further action in Singapore",
-    "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-    "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-21T03:38:01+00:00"
   }
 ]
