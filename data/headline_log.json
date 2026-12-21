@@ -1,5 +1,33 @@
 [
   {
+    "title": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
+    "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+    "summary": "The new models come as Anthropic is facing backlash for new safeguards that it announced last week.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-21T19:31:01+00:00"
+  },
+  {
+    "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+    "link": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+    "summary": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether \u201cadulthood\u201d looks anything like they thought it would.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-21T19:26:06+00:00"
+  },
+  {
+    "title": "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
+    "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+    "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-21T19:17:13+00:00"
+  },
+  {
+    "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+    "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+    "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-21T19:15:23+00:00"
+  },
+  {
     "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins \u2014 what\u2019s next?",
     "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
     "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
@@ -453,12 +481,5 @@
     "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
     "source": "CNBC",
     "pub_iso": "2026-12-21T03:38:01+00:00"
-  },
-  {
-    "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-    "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-    "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-21T01:35:58+00:00"
   }
 ]
