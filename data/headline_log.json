@@ -1,5 +1,12 @@
 [
   {
+    "title": "Chip stocks fall after House passes bill tightening AI export controls",
+    "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+    "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-22T09:26:33+00:00"
+  },
+  {
     "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
     "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
     "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
@@ -131,6 +138,13 @@
     "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
     "source": "CNBC",
     "pub_iso": "2026-12-21T21:13:10+00:00"
+  },
+  {
+    "title": "Capital One to buy Cars.com for about $993 million",
+    "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+    "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-21T21:05:55+00:00"
   },
   {
     "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
@@ -369,26 +383,5 @@
     "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
     "source": "CNBC",
     "pub_iso": "2026-12-21T15:53:48+00:00"
-  },
-  {
-    "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-    "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-    "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-21T15:39:00+00:00"
-  },
-  {
-    "title": "Anthropic\u2019s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
-    "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
-    "summary": "Anthropic is back below the $2 trillion market-cap threshold, just one session after hitting that milestone for the first time.",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-21T15:33:00+00:00"
-  },
-  {
-    "title": "Is it fair to ask a family member for a loan right before Christmas?",
-    "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-    "summary": "\u201cI participate in a 12-step program and enabling is something we don\u2019t do.\u201d",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-21T15:27:00+00:00"
   }
 ]
