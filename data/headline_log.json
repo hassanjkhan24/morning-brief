@@ -1,5 +1,33 @@
 [
   {
+    "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+    "link": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+    "summary": "Semis are getting rocked after the House on Monday passed a package of AI export bills.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-22T14:06:24+00:00"
+  },
+  {
+    "title": "How Dell\u2019s stock defied the doubters to become one of the S&P 500\u2019s biggest winners this year",
+    "link": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
+    "summary": "Dell pushed past elevated memory-chip costs and a sluggish PC market as it rode strong AI server demand to massive outperformance.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-22T14:00:00+00:00"
+  },
+  {
+    "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
+    "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+    "summary": "Our home of 30 years isn\u2019t meant for aging in place, but we can\u2019t afford to leave it.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-22T13:55:00+00:00"
+  },
+  {
+    "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins \u2014 what\u2019s next?",
+    "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+    "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-22T13:54:00+00:00"
+  },
+  {
     "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
     "link": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
     "summary": "Two decades, 78 surveys and more than 64,000 interviews. Here\u2019s the story they tell about the country.",
@@ -292,54 +320,5 @@
     "summary": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
     "source": "CNBC",
     "pub_iso": "2026-12-21T20:32:30+00:00"
-  },
-  {
-    "title": "Nvidia CEO Jensen Huang vows to work \u2018tirelessly\u2019 to regain trust. Here's his holiday letter to employees",
-    "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-    "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-21T20:09:14+00:00"
-  },
-  {
-    "title": "The market looks to make it four in a row \u2014 plus, Amazon lets an outside AI agent in",
-    "link": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
-    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-21T20:03:45+00:00"
-  },
-  {
-    "title": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
-    "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-    "summary": "\u201cSince I didn\u2019t spend any real money on the flights, he said I should split the rest of the trip\u2019s costs with him 50/50.\u201d",
-    "source": "MarketWatch",
-    "pub_iso": "2026-12-21T20:00:00+00:00"
-  },
-  {
-    "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
-    "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
-    "summary": "Abbott Laboratories traded twice its average daily call volume last Friday, signaling active upside positioning ahead of the company\u2019s Jan. 22 earnings release.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-21T19:52:12+00:00"
-  },
-  {
-    "title": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
-    "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-    "summary": "The new models come as Anthropic is facing backlash for new safeguards that it announced last week.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-21T19:31:01+00:00"
-  },
-  {
-    "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-    "link": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
-    "summary": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether \u201cadulthood\u201d looks anything like they thought it would.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-21T19:26:06+00:00"
-  },
-  {
-    "title": "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
-    "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-    "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-21T19:17:13+00:00"
   }
 ]
