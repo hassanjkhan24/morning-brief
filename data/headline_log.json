@@ -133,6 +133,13 @@
     "pub_iso": "2026-12-22T01:08:17+00:00"
   },
   {
+    "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+    "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+    "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-22T00:32:05+00:00"
+  },
+  {
     "title": "Jim Cramer breaks down the catalysts behind Wall Street\u2019s remarkable turnaround",
     "link": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
     "summary": "CNBC\u2019s Jim Cramer said Wall Street\u2019s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
@@ -187,6 +194,13 @@
     "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
     "source": "CNBC",
     "pub_iso": "2026-12-21T21:05:55+00:00"
+  },
+  {
+    "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+    "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+    "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
+    "source": "CNBC",
+    "pub_iso": "2026-12-21T21:04:44+00:00"
   },
   {
     "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
@@ -369,19 +383,5 @@
     "summary": "\u201cIf they can afford a $1,000 dog, they don\u2019t need my help.\u201d",
     "source": "MarketWatch",
     "pub_iso": "2026-12-21T17:00:00+00:00"
-  },
-  {
-    "title": "Jim Cramer's list of stocks to buy \u2014 and names to trim \u2014 right now",
-    "link": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-list-of-stocks-to-buy-and-names-to-trim-right-now.html",
-    "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-21T16:41:33+00:00"
-  },
-  {
-    "title": "10-year Treasury retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
-    "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-    "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-21T16:40:37+00:00"
   }
 ]
