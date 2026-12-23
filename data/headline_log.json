@@ -1,5 +1,19 @@
 [
   {
+    "title": "\u2018Jarring\u2019 new forecast shows Social Security\u2019s insolvency arriving even earlier in 2032, with deeper cuts",
+    "link": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
+    "summary": "Benefits would be cut by 25%, or more than $500 a month, new forecast shows",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-23T17:17:00+00:00"
+  },
+  {
+    "title": "Software engineers are having an identity crisis: \u2018No one here is writing code anymore\u2019",
+    "link": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
+    "summary": "Some software engineers dread babysitting AI agents all day. Others like the challenge of delving deeper into product design.",
+    "source": "MarketWatch",
+    "pub_iso": "2026-12-23T17:12:00+00:00"
+  },
+  {
     "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
     "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
     "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington\u2019s move to restrict chip exports.",
@@ -397,12 +411,5 @@
     "summary": "Switzerland\u2019s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
     "source": "CNBC",
     "pub_iso": "2026-12-22T23:45:21+00:00"
-  },
-  {
-    "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-    "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-    "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
-    "source": "CNBC",
-    "pub_iso": "2026-12-22T23:24:32+00:00"
   }
 ]
